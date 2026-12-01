@@ -104,7 +104,7 @@ button:focus-visible {
 .btn {
     display: inline-block;
     padding: 10px 24px;
-    border: 1.5px solid var(--primary);
+    border: 1.5px solid var(--white);
     border-radius: 8px;
     font-family: inherit;
     font-size: 0.95rem;
@@ -112,7 +112,8 @@ button:focus-visible {
     line-height: 1.5;
     text-align: center;
     cursor: pointer;
-    transition: background-color 0.2s, color 0.2s;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
 }
 
 .btn-primary {
@@ -127,14 +128,16 @@ button:focus-visible {
 
 .btn-secondary,
 .btn-outline {
-    background: transparent;
-    color: var(--primary);
+    background: var(--white);
+    color: var(--dark);
+    border-color: var(--dark);
 }
 
 .btn-secondary:hover,
 .btn-outline:hover {
-    background: var(--primary);
+    background: var(--dark);
     color: var(--white);
+    border-color: var(--dark);
 }
 
 .btn-sm {
