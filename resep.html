@@ -19,9 +19,9 @@
             </a>
             <ul class="nav-menu" id="nav-menu">
                 <li><a href="index.html" class="nav-link">Beranda</a></li>
-                <li><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li><a href="" class="nav-link">Tentang</a></li>
                 <li><a href="resep.html" class="nav-link active">Resep</a></li>
-                <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+                <li><a href="" class="nav-link">Kontak</a></li>
             </ul>
             <button class="hamburger" id="hamburger" aria-label="Menu navigasi">
                 <span class="bar"></span>
@@ -49,334 +49,730 @@
                 <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
                 <button type="button" class="filter-btn" data-filter="makanan-berat">Makanan Berat</button>
                 <button type="button" class="filter-btn" data-filter="makanan-ringan">Makanan Ringan</button>
-                <button type="button" class="filter-btn" data-filter="minuman">Minuman</button>
-                <button type="button" class="filter-btn" data-filter="dessert">Dessert</button>
             </div>
-            <p class="recipe-result" aria-live="polite">Menampilkan <strong id="recipeCount">17</strong> resep</p>
+            <p class="recipe-result" aria-live="polite">Menampilkan <strong id="recipeCount">38</strong> resep</p>
 
             <div class="recipes-grid">
 
-
-                <!-- Resep 2 -->
-                <article class="recipe-card recipe-card-full" id="ayam-bakar-kecap" data-category="makanan-berat">
+                <!-- Resep 1 -->
+                <article class="recipe-card recipe-card-full" id="mie-aceh" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
+                        <span class="recipe-card-badge">Aceh</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/ayam-bakar-kecap.png" alt="Ayam Bakar Kecap" width="350" loading="lazy">
+                            <img src="images/ACEH.png" alt="Mie Aceh" width="350" loading="lazy">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Ayam Bakar Kecap</h2>
-                        <p class="recipe-card-desc">Ayam bakar kecap merupakan hidangan khas Indonesia yang memiliki cita rasa manis, gurih, dan sedikit smoky dari proses pembakaran.</p>
+                        <h2 class="recipe-card-title">Mie Aceh</h2>
+                        <p class="recipe-card-desc">Mi kuning berbumbu rempah pekat, biasanya disajikan dengan daging atau seafood dan rasa pedas gurih.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 60 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
                         </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ayam-bakar-kecap">Lihat Detail</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="mie-aceh">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 2 -->
+                <article class="recipe-card recipe-card-full" id="arsik-ikan" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sumatera Utara</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SUMUT.png" alt="Arsik Ikan" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Arsik Ikan</h2>
+                        <p class="recipe-card-desc">Ikan dimasak perlahan dengan bumbu khas Batak, termasuk andaliman dan kecombrang, menghasilkan rasa gurih, segar, dan aromatik.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 50 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="arsik-ikan">Lihat Detail</button>
                     </div>
                 </article>
 
                 <!-- Resep 3 -->
-                <article class="recipe-card recipe-card-full" id="rendang-daging-sapi" data-category="makanan-berat">
+                <article class="recipe-card recipe-card-full" id="rendang" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
+                        <span class="recipe-card-badge">Sumatera Barat</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/rendang-daging-sapi.png" alt="Rendang Daging Sapi" width="350" loading="lazy">
+                            <img src="images/SUMBAR.png" alt="Rendang" width="350" loading="lazy">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Rendang Daging Sapi</h2>
-                        <p class="recipe-card-desc">Rendang merupakan salah satu makanan khas Sumatera Barat yang terkenal dengan kekayaan rempahnya.</p>
+                        <h2 class="recipe-card-title">Rendang</h2>
+                        <p class="recipe-card-desc">Daging sapi dimasak dalam santan dan rempah hingga bumbu pekat, harum, dan meresap.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 3-4 jam</span>
+                            <span class="meta-item">⏱️ 2–3 jam</span>
                             <span class="meta-item">📊 Sulit</span>
                         </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="rendang-daging-sapi">Lihat Detail</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="rendang">Lihat Detail</button>
                     </div>
                 </article>
 
                 <!-- Resep 4 -->
-                <article class="recipe-card recipe-card-full" id="ayam-geprek-sambal-bawang" data-category="makanan-berat">
+                <article class="recipe-card recipe-card-full" id="gulai-ikan-patin" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
+                        <span class="recipe-card-badge">Riau</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/ayam-geprek-sambal-bawang.png" alt="Ayam Geprek Sambal Bawang" width="350" loading="lazy">
+                            <img src="images/RIAU.png" alt="Gulai Ikan Patin" width="350" loading="lazy">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Ayam Geprek Sambal Bawang</h2>
-                        <p class="recipe-card-desc">Ayam geprek merupakan makanan populer yang menggabungkan ayam goreng tepung renyah dengan sambal bawang pedas.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 40 Menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ayam-geprek-sambal-bawang">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 5 -->
-                <article class="recipe-card recipe-card-full" id="mie-goreng-jawa" data-category="makanan-berat">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/mie-goreng-jawa.png" alt="Mie Goreng Jawa" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Mie Goreng Jawa</h2>
-                        <p class="recipe-card-desc">Mie goreng Jawa merupakan hidangan berbahan dasar mi yang dimasak dengan bumbu khas tradisional. Rasanya cenderung gurih dan manis dengan aroma bawang yang kuat.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 25 Menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="mie-goreng-jawa">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 6 -->
-                <article class="recipe-card recipe-card-full" id="soto-ayam-lamongan" data-category="makanan-berat">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/soto-ayam-lamongan.png" alt="Soto Ayam Lamongan" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Soto Ayam Lamongan</h2>
-                        <p class="recipe-card-desc">Soto ayam Lamongan merupakan hidangan berkuah khas Jawa Timur dengan kuah kuning yang kaya rempah. Soto ini memiliki ciri khas taburan koya yang memberikan  tekstur dan cita rasa gurih.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 60 Menit</span>
-                            <span class="meta-item">📊 Sedang</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="soto-ayam-lamongan">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 7 -->
-                <article class="recipe-card recipe-card-full" id="ikan-bakar-sambal-dabu-dabu" data-category="makanan-berat">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/ikan-bakar-sambal-dabu.png" alt="Ikan Bakar Sambal Dabu-Dabu" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Ikan Bakar Sambal Dabu-Dabu</h2>
-                        <p class="recipe-card-desc">Ikan bakar sambal dabu-dabu merupakan hidangan khas Manado yang memiliki perpaduan rasa gurih, segar, dan sedikit pedas.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 45 Menit</span>
-                            <span class="meta-item">📊 Sedang</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ikan-bakar-sambal-dabu-dabu">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 8 -->
-                <article class="recipe-card recipe-card-full" id="capcay-kuah-seafood" data-category="makanan-berat">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/capcay-kuah-seafood.png" alt="Capcay Kuah Seafood" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Capcay Kuah Seafood</h2>
-                        <p class="recipe-card-desc">Capcay kuah seafood merupakan hidangan yang menggabungkan berbagai jenis sayuran dengan tambahan udang, bakso ikan, atau cumi.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 30 Menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="capcay-kuah-seafood">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 9 -->
-                <article class="recipe-card recipe-card-full" id="semur-daging-kentang" data-category="makanan-berat">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Berat</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/semur-daging-kentang.png" alt="Semur Daging Kentang" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Semur Daging Kentang</h2>
-                        <p class="recipe-card-desc">Semur daging kentang merupakan makanan tradisional Indonesia yang memiliki cita rasa manis dan gurih.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 75 Menit</span>
-                            <span class="meta-item">📊 Sedang</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="capcay-kuah-seafood">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 10 -->
-                <article class="recipe-card recipe-card-full" id="pisang-goreng-crispy" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/pisang-goreng-crispy.png" alt="Pisang Goreng Crispy" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Pisang Goreng Crispy</h2>
-                        <p class="recipe-card-desc">Pisang goreng crispy adalah camilan berbahan dasar pisang yang dibalut adonan tepung, lalu digoreng hingga keemasan.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 15-20 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="pisang-goreng-crispy">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 11 -->
-                <article class="recipe-card recipe-card-full" id="cireng-bumbu-rujak" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/cireng-bumbu-rujak.png" alt="Cireng Bumbu Rujak" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Cireng Bumbu Rujak</h2>
-                        <p class="recipe-card-desc">Cireng merupakan camilan khas Jawa Barat yang terbuat dari tepung tapioka atau aci. Teksturnya kenyal di bagian dalam dan renyah di bagian luar.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 30 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="cireng-bumbu-rujak">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 12 -->
-                <article class="recipe-card recipe-card-full" id="tahu-crispy" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/tahu-crispy.png" alt="Tahu Crispy" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Tahu Crispy</h2>
-                        <p class="recipe-card-desc">Tahu crispy adalah camilan dari tahu putih yang dipotong kecil dan dilapisi adonan tepung berbumbu.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 25 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="tahu-crispy">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 13 -->
-                <article class="recipe-card recipe-card-full" id="popcorn-caramel" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/popcorn-caramel.png" alt="Popcorn Caramel" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Popcorn Caramel</h2>
-                        <p class="recipe-card-desc">Popcorn caramel dibuat dari jagung khusus popcorn yang mengembang ketika dipanaskan, kemudian dilapisi karamel.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 20 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="popcorn-caramel">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 14 -->
-                <article class="recipe-card recipe-card-full" id="risol-mayo" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/risol-mayo.png" alt="Risol Mayo" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Risol Mayo</h2>
-                        <p class="recipe-card-desc">Risol mayo adalah camilan berkulit tipis dengan isian mayones, telur, sosis, dan keju. Bagian luarnya dilapisi tepung panir lalu digoreng hingga renyah.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 45-60 menit</span>
-                            <span class="meta-item">📊 Sedang</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="risol-mayo">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 15 -->
-                <article class="recipe-card recipe-card-full" id="sosis-gulung-mie" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/sosis-gulung-mie.png" alt="Sosis Gulung Mie" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Sosis Gulung Mie</h2>
-                        <p class="recipe-card-desc">Sosis gulung mie merupakan camilan praktis yang menggabungkan sosis dan mi instan. Sosis dililit mi, kemudian digoreng hingga bagian luarnya renyah.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 30 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="sosis-gulung-mie">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 16 -->
-                <article class="recipe-card recipe-card-full" id="bolu-kukus-mekar" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/bolu-kukus-mekar.png" alt="Bolu Kukus Mekar" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Bolu Kukus Mekar</h2>
-                        <p class="recipe-card-desc">Bolu kukus mekar adalah kue tradisional yang bentuknya menyerupai bunga mekar. Teksturnya lembut dan empuk dengan rasa manis.</p>
-                        <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 30 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
-                        </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="bolu-kukus-mekar">Lihat Detail</button>
-                    </div>
-                </article>
-
-                <!-- Resep 16 -->
-                <article class="recipe-card recipe-card-full" id="klepon-isi-gula-merah" data-category="makanan-ringan">
-                    <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Makanan Ringan</span>
-                        <div class="recipe-card-overlay">
-                            <img src="images/klepon-isi-gula-merah.png" alt="Klepon Isi Gula Merah" width="350" loading="lazy">
-                        </div>
-                    </div>
-                    <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Klepon Isi Gula Merah</h2>
-                        <p class="recipe-card-desc">Klepon adalah jajanan tradisional berbentuk bola kecil berwarna hijau dari tepung ketan dan aroma pandan.</p>
+                        <h2 class="recipe-card-title">Gulai Ikan Patin</h2>
+                        <p class="recipe-card-desc">Gulai berkuah santan dengan ikan patin, rasa gurih, sedikit asam, dan wangi kunyit serta serai.</p>
                         <div class="recipe-card-meta">
                             <span class="meta-item">⏱️ 40 menit</span>
                             <span class="meta-item">📊 Sedang</span>
                         </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="klepon-isi-gula-merah">Lihat Detail</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="gulai-ikan-patin">Lihat Detail</button>
                     </div>
                 </article>
 
-                <!-- Resep 2 -->
-                <article class="recipe-card recipe-card-full" id="es-cendol" data-category="minuman">
+                <!-- Resep 5 -->
+                <article class="recipe-card recipe-card-full" id="mie-tarempa" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Minuman</span>
+                        <span class="recipe-card-badge">Kepulauan Riau</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/es-cendol.svg" alt="Es cendol dengan santan dan gula merah" width="350" loading="lazy">
+                            <img src="images/KEPULAUAN RIAU.png" alt="Mie Tarempa" width="350" loading="lazy">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h2 class="recipe-card-title">Es Cendol Dawet</h2>
-                        <p class="recipe-card-desc">Butiran cendol hijau kenyal dengan santan segar dan gula merah cair. Menyegarkan di cuaca panas.</p>
+                        <h2 class="recipe-card-title">Mie Tarempa</h2>
+                        <p class="recipe-card-desc">Mi khas Kepulauan Riau dengan ikan, cabai, dan kuah atau tumisan yang gurih pedas.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 25 menit</span>
+                            <span class="meta-item">⏱️ 30 menit</span>
                             <span class="meta-item">📊 Mudah</span>
                         </div>
-                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="es-cendol">Lihat Detail</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="mie-tarempa">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 6 -->
+                <article class="recipe-card recipe-card-full" id="gulai-tepek-ikan" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Jambi</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/JAMBI.png" alt="Gulai Tepek Ikan" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Gulai Tepek Ikan</h2>
+                        <p class="recipe-card-desc">Adonan ikan dan sagu dibentuk pipih, lalu disajikan dalam kuah gulai santan berbumbu.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 50 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="gulai-tepek-ikan">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 7 -->
+                <article class="recipe-card recipe-card-full" id="pempek" data-category="makanan-ringan">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sumatera Selatan</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SUMSEL.png" alt="Pempek" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Pempek</h2>
+                        <p class="recipe-card-desc">Olahan ikan dan sagu yang kenyal, biasanya disantap bersama kuah cuko asam manis pedas.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 60 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="pempek">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 8 -->
+                <article class="recipe-card recipe-card-full" id="pendap" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Bengkulu</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/BENGKULU.png" alt="Pendap" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Pendap</h2>
+                        <p class="recipe-card-desc">Ikan berbumbu dibungkus daun talas atau daun pisang dan dimasak lama hingga bumbu meresap.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 2 jam</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="pendap">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 9 -->
+                <article class="recipe-card recipe-card-full" id="seruit" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Lampung</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/LAMPUNG.png" alt="Seruit" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Seruit</h2>
+                        <p class="recipe-card-desc">Ikan bakar yang disantap bersama sambal terasi dan lalapan; dapat ditambah tempoyak untuk cita rasa khas.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="seruit">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 10 -->
+                <article class="recipe-card recipe-card-full" id="lempah-kuning" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Kepulauan Bangka Belitung</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/BANGKABELITUNG.png" alt="Lempah Kuning" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Lempah Kuning</h2>
+                        <p class="recipe-card-desc">Sup ikan berkuah kuning segar dengan kunyit, cabai, dan asam, populer di Bangka-Belitung.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="lempah-kuning">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 11 -->
+                <article class="recipe-card recipe-card-full" id="kerak-telor" data-category="makanan-ringan">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">DKI Jakarta</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/DKI JAKARTA.png" alt="Kerak Telor" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Kerak Telor</h2>
+                        <p class="recipe-card-desc">Jajanan Betawi dari beras ketan, telur, ebi, dan kelapa sangrai yang dimasak hingga gurih.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="kerak-telor">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 12 -->
+                <article class="recipe-card recipe-card-full" id="batagor" data-category="makanan-ringan">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Jawa Barat</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/JAWA BARAT.png" alt="Batagor" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Batagor</h2>
+                        <p class="recipe-card-desc">Tahu dan adonan ikan dibentuk, digoreng, lalu disajikan dengan saus kacang gurih.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 45 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="batagor">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 13 -->
+                <article class="recipe-card recipe-card-full" id="lumpia-semarang" data-category="makanan-ringan">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Jawa Tengah</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/JAWA TENGAH.png" alt="Lumpia Semarang" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Lumpia Semarang</h2>
+                        <p class="recipe-card-desc">Kulit tipis berisi rebung, telur, dan ayam/udang dengan rasa manis gurih.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 45 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="lumpia-semarang">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 14 -->
+                <article class="recipe-card recipe-card-full" id="gudeg" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">DI Yogyakarta</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/DI YOGYAKARTA.png" alt="Gudeg" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Gudeg</h2>
+                        <p class="recipe-card-desc">Nangka muda dimasak lama bersama santan, gula, dan rempah hingga manis gurih serta berwarna cokelat.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 2 jam</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="gudeg">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 15 -->
+                <article class="recipe-card recipe-card-full" id="rawon" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Jawa Timur</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/JAWA TIMUR.png" alt="Rawon" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Rawon</h2>
+                        <p class="recipe-card-desc">Sup daging berkuah hitam khas keluak, dengan rasa gurih dan aroma rempah.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 90 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="rawon">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 16 -->
+                <article class="recipe-card recipe-card-full" id="sate-bandeng" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Banten</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/BANTEN.png" alt="Sate Bandeng" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Sate Bandeng</h2>
+                        <p class="recipe-card-desc">Bandeng berbumbu yang diolah tanpa duri besar, dibentuk kembali dan dipanggang hingga harum.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 60 menit</span>
+                            <span class="meta-item">📊 Sulit</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="sate-bandeng">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 17 -->
+                <article class="recipe-card recipe-card-full" id="ayam-betutu" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Bali</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/BALI.png" alt="Ayam Betutu" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Ayam Betutu</h2>
+                        <p class="recipe-card-desc">Ayam berbumbu base genep yang dimasak perlahan hingga empuk dan kaya aroma rempah.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 2 jam</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ayam-betutu">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 18 -->
+                <article class="recipe-card recipe-card-full" id="ayam-taliwang" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Nusa Tenggara Barat</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/NTB.png" alt="Ayam Taliwang" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Ayam Taliwang</h2>
+                        <p class="recipe-card-desc">Ayam bakar dengan sambal khas yang pedas, gurih, dan beraroma kemangi atau terasi.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 55 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ayam-taliwang">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 19 -->
+                <article class="recipe-card recipe-card-full" id="sei-sapi" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Nusa Tenggara Timur</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/NTT.png" alt="Se'i Sapi" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Se'i Sapi</h2>
+                        <p class="recipe-card-desc">Daging sapi berbumbu yang dimasak perlahan dengan aroma asap; versi rumahan memakai panggangan atau oven.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 45 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="sei-sapi">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 20 -->
+                <article class="recipe-card recipe-card-full" id="bubur-pedas" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Kalimantan Barat</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/KALIMANTAN BARAT.png" alt="Bubur Pedas" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Bubur Pedas</h2>
+                        <p class="recipe-card-desc">Bubur beras dengan sayuran, rempah, dan kelapa sangrai; rasa hangat, gurih, dan sedikit pedas.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 60 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="bubur-pedas">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 21 -->
+                <article class="recipe-card recipe-card-full" id="juhu-umbut-rotan" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Kalimantan Tengah</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/KALIMANTAN TENGAH.png" alt="Juhu Umbut Rotan" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Juhu Umbut Rotan</h2>
+                        <p class="recipe-card-desc">Sayur tradisional dari umbut rotan yang dimasak dengan santan dan bumbu, memiliki rasa khas dan tekstur lembut.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 45 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="juhu-umbut-rotan">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 22 -->
+                <article class="recipe-card recipe-card-full" id="soto-banjar" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Kalimantan Selatan</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/KALIMANTAN SELATAN.png" alt="Soto Banjar" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Soto Banjar</h2>
+                        <p class="recipe-card-desc">Soto ayam berkuah bening kekuningan dengan aroma rempah, biasanya disajikan bersama perkedel atau telur.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 60 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="soto-banjar">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 23 -->
+                <article class="recipe-card recipe-card-full" id="ayam-cincane" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Kalimantan Timur</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/KALIMANTAN TIMUR.png" alt="Ayam Cincane" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Ayam Cincane</h2>
+                        <p class="recipe-card-desc">Ayam berbumbu merah khas Samarinda, dimasak hingga bumbu meresap lalu dipanggang atau dibakar.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 55 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ayam-cincane">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 24 -->
+                <article class="recipe-card recipe-card-full" id="nasi-subut" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Kalimantan Utara</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/KALIMANTAN UTARA.png" alt="Nasi Subut" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Nasi Subut</h2>
+                        <p class="recipe-card-desc">Nasi berwarna ungu dari campuran ubi ungu, sering disajikan dengan lauk sederhana dan sayuran.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="nasi-subut">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 25 -->
+                <article class="recipe-card recipe-card-full" id="tinutuan" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sulawesi Utara</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SULAWESI UTARA.png" alt="Tinutuan (Bubur Manado)" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Tinutuan (Bubur Manado)</h2>
+                        <p class="recipe-card-desc">Bubur nasi dengan labu, jagung, dan sayuran hijau, dikenal sebagai sarapan hangat yang kaya sayur.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 50 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="tinutuan">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 26 -->
+                <article class="recipe-card recipe-card-full" id="kaledo" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sulawesi Tengah</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SULAWESI TENGAH.png" alt="Kaledo" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Kaledo</h2>
+                        <p class="recipe-card-desc">Sup tulang kaki sapi dengan kuah asam pedas yang segar; sajian khas Donggala/Palu.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 2 jam</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="kaledo">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 27 -->
+                <article class="recipe-card recipe-card-full" id="coto-makassar" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sulawesi Selatan</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SULAWESI SELATAN.png" alt="Coto Makassar" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Coto Makassar</h2>
+                        <p class="recipe-card-desc">Sup daging dan jeroan (opsional) dengan kuah kacang serta rempah yang kaya, disajikan dengan ketupat atau nasi.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 90 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="coto-makassar">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 28 -->
+                <article class="recipe-card recipe-card-full" id="sinonggi" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sulawesi Tenggara</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SULAWESI TENGGARA.png" alt="Sinonggi" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Sinonggi</h2>
+                        <p class="recipe-card-desc">Makanan berbahan sagu yang disiram air panas hingga menjadi papeda kental, disantap bersama kuah ikan atau sayur.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="sinonggi">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 29 -->
+                <article class="recipe-card recipe-card-full" id="binte-biluhuta" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Gorontalo</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/GORONTALO.png" alt="Binte Biluhuta" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Binte Biluhuta</h2>
+                        <p class="recipe-card-desc">Sup jagung khas Gorontalo dengan ikan atau udang, kelapa parut, dan rasa segar dari jeruk.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="binte-biluhuta">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 30 -->
+                <article class="recipe-card recipe-card-full" id="jepa" data-category="makanan-ringan">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Sulawesi Barat</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/SULAWESI BARAT.png" alt="Jepa" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Jepa</h2>
+                        <p class="recipe-card-desc">Roti pipih tradisional dari sagu dan kelapa, dipanggang di wajan datar; dapat disantap dengan ikan atau gula.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 30 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="jepa">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 31 -->
+                <article class="recipe-card recipe-card-full" id="papeda-kuah-kuning" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Maluku</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/MALUKU.png" alt="Papeda dan Ikan Kuah Kuning" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Papeda dan Ikan Kuah Kuning</h2>
+                        <p class="recipe-card-desc">Papeda bertekstur kenyal dari sagu dipadukan dengan kuah ikan berbumbu kunyit, serai, dan jeruk.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="papeda-kuah-kuning">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 32 -->
+                <article class="recipe-card recipe-card-full" id="gohu-ikan" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Maluku Utara</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/MALUKU UTARA.png" alt="Gohu Ikan" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Gohu Ikan</h2>
+                        <p class="recipe-card-desc">Olahan ikan segar berbumbu jeruk, cabai, bawang, dan kemangi; dikenal sebagai sashimi-style lokal, gunakan ikan sangat segar dan penanganan higienis.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 20 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="gohu-ikan">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 33 -->
+                <article class="recipe-card recipe-card-full" id="ikan-bakar-manokwari" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Papua Barat</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/PAPUA BARAT.png" alt="Ikan Bakar Manokwari" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Ikan Bakar Manokwari</h2>
+                        <p class="recipe-card-desc">Ikan bakar yang disajikan dengan sambal cabai merah dan bawang yang pedas segar.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ikan-bakar-manokwari">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 34 -->
+                <article class="recipe-card recipe-card-full" id="ikan-kuah-asam" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Papua Barat Daya</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/PAPUA BARAT DAYA.png" alt="Ikan Kuah Asam" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Ikan Kuah Asam</h2>
+                        <p class="recipe-card-desc">Sup ikan segar dengan kuah bening, tomat, jeruk, dan rempah sederhana yang ringan.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 30 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ikan-kuah-asam">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 35 -->
+                <article class="recipe-card recipe-card-full" id="papeda" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Papua</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/PAPUA.jpeg" alt="Papeda" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Papeda</h2>
+                        <p class="recipe-card-desc">Makanan pokok berbahan sagu yang dimasak dengan air panas hingga bening, kental, dan kenyal.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 15 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="papeda">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 36 -->
+                <article class="recipe-card recipe-card-full" id="sagu-lempeng" data-category="makanan-ringan">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Papua Selatan</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/PAPUA SELATAN.png" alt="Sagu Lempeng" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Sagu Lempeng</h2>
+                        <p class="recipe-card-desc">Camilan sagu yang dipanggang dalam cetakan atau wajan hingga padat dan kering, cocok disantap dengan teh.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="sagu-lempeng">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 37 -->
+                <article class="recipe-card recipe-card-full" id="ikan-bakar-rica" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Papua Tengah</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/PAPUA TENGAH.png" alt="Ikan Bakar Rica" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Ikan Bakar Rica</h2>
+                        <p class="recipe-card-desc">Ikan bakar dengan sambal rica berbahan cabai, bawang, dan tomat yang kuat.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ikan-bakar-rica">Lihat Detail</button>
+                    </div>
+                </article>
+
+                <!-- Resep 38 -->
+                <article class="recipe-card recipe-card-full" id="ikan-panggang-sayur-lokal" data-category="makanan-berat">
+                    <div class="recipe-card-image">
+                        <span class="recipe-card-badge">Papua Pegunungan</span>
+                        <div class="recipe-card-overlay">
+                            <img src="images/PAPUA PEGUNUNGAN.png" alt="Udang/Ikan Panggang dengan Sayur Lokal" width="350" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="recipe-card-body">
+                        <h2 class="recipe-card-title">Udang/Ikan Panggang dengan Sayur Lokal</h2>
+                        <p class="recipe-card-desc">Hidangan sederhana yang memadukan protein panggang dengan sayuran lokal; resep rumahan ini menyesuaikan bahan yang mudah ditemukan.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Mudah</span>
+                        </div>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="ikan-panggang-sayur-lokal">Lihat Detail</button>
                     </div>
                 </article>
 
