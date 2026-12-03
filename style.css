@@ -1029,6 +1029,59 @@ button:focus-visible {
     transform: translateY(0);
 }
 
+/* ---- Hero & Page Load Animation ---- */
+.hero .fade-in,
+.section .fade-in {
+    transition-delay: 0ms;
+}
+
+.hero .fade-in,
+.index-home .fade-in,
+.resep-home .fade-in,
+.tentang-home .fade-in {
+    transition-delay: 0ms !important;
+}
+
+/* Staggered fade-up delays for recipe cards */
+.recipe-card-full {
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.recipe-card-full.rec-1 { transition-delay: 0ms; }
+.recipe-card-full.rec-2 { transition-delay: 70ms; }
+.recipe-card-full.rec-3 { transition-delay: 140ms; }
+.recipe-card-full.rec-4 { transition-delay: 210ms; }
+.recipe-card-full.rec-5 { transition-delay: 280ms; }
+.recipe-card-full.rec-6 { transition-delay: 350ms; }
+.recipe-card-full.rec-7 { transition-delay: 420ms; }
+.recipe-card-full.rec-8 { transition-delay: 490ms; }
+.recipe-card-full.rec-9 { transition-delay: 560ms; }
+.recipe-card-full.rec-10 { transition-delay: 630ms; }
+
+/* Image fade-in on load */
+.recipe-card-image img {
+    transition: opacity 0.4s ease;
+}
+
+.recipe-card-image.loaded img {
+    opacity: 1;
+}
+
+/* Hover transitions with cubic-bezier */
+.recipe-card {
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+
+.recipe-card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 12px 32px rgba(62, 39, 35, 0.1);
+}
+
+/* Reduced shadow on non-hover state */
+.recipe-card {
+    box-shadow: 0 4px 12px rgba(62, 39, 35, 0.05);
+}
+
 /* ---- Fade Out Transition for Navigation ---- */
 .fade-out {
     transition: opacity 0.4s ease-out, transform 0.4s ease-out;
