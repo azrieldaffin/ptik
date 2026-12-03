@@ -1,5 +1,32 @@
 document.addEventListener('DOMContentLoaded', function () {
 
+    // ---- Anti-Blank Safeguard: Pastikan fade-in tidak stuck di opacity: 0 ----
+    // Setelah 500ms elemen .fade-in/.reveal di viewport mendapat class visible,
+    // dengan pengaman maksimal 1.5 detik agar tidak ada element terjebak.
+    (function () {
+        var alreadyRun = false;
+        if (alreadyRun) return;
+        alreadyRun = true;
+
+        setTimeout(function () {
+            var elements = document.querySelectorAll('.fade-in, .reveal');
+            var maxTimeout = setTimeout(function () {
+                // Force all remaining hidden fade-ins to become visible after 1.5s
+                elements = document.querySelectorAll('.fade-in:not(.visible), .reveal:not(.visible)');
+                elements.forEach(function (el) {
+                    if (!el.getBoundingClientRect().height) return;
+                    el.classList.add('visible');
+                });
+            }, 1500);
+
+            elements.forEach(function (el) {
+                if (el.getBoundingClientRect().top <= window.innerHeight && el.getBoundingClientRect().bottom >= 0) {
+                    el.classList.add('visible');
+                }
+            });
+        }, 500);
+    })();
+
     // ---- Mobile Hamburger Menu ----
     const hamburger = document.getElementById('hamburger');
     const navMenu = document.getElementById('nav-menu');
