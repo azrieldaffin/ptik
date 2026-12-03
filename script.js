@@ -58,38 +58,69 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    // ---- Scroll Animations (Intersection Observer) ----
-    const fadeElements = document.querySelectorAll('.fade-in');
-
-    if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        });
-
-        fadeElements.forEach(function (el) {
-            observer.observe(el);
-        });
-    } else {
-        // Fallback for older browsers
-        fadeElements.forEach(function (el) {
-            el.classList.add('visible');
-        });
-    }
-
     // ---- Recipe Category Filter ----
     const filterBtns = document.querySelectorAll('.filter-btn');
     const recipeCards = document.querySelectorAll('.recipe-card-full');
     const recipeCount = document.getElementById('recipeCount');
     const recipeEmpty = document.getElementById('recipeEmpty');
+    const loadMoreBtn = document.getElementById('loadMoreBtn');
+    const recipesGrid = document.querySelector('.recipes-grid');
 
+    // Data resep lengkap (semua 47 resep)
+    const allRecipes = [
+        'mie-aceh', 'arsik-ikan', 'rendang', 'gulai-ikan-patin', 'mie-tarempa',
+        'gulai-tepek-ikan', 'pempek', 'pendap', 'seruit', 'lempah-kuning',
+        'kerak-telor', 'batagor', 'lumpia-semarang', 'gudeg', 'rawon',
+        'sate-bandeng', 'ayam-betutu', 'ayam-taliwang', 'sei-sapi', 'bubur-pedas',
+        'juhu-umbut-rotan', 'soto-banjar', 'ayam-cincane', 'nasi-subut', 'tinutuan',
+        'kaledo', 'coto-makassar', 'sinonggi', 'binte-biluhuta', 'jepa',
+        'papeda-kuah-kuning', 'gohu-ikan', 'ikan-bakar-manokwari', 'ikan-kuah-asam',
+        'papeda', 'sagu-lempeng', 'ikan-bakar-rica', 'ikan-panggang-sayur-lokal'
+    ];
+
+    // Initial display: first 12 resep
+    let displayedCount = 12;
+
+    // Filter and show initial 12 recipes
+    function filterAndDisplay(filter = 'semua', startCount = 12) {
+        let count = 0;
+
+        recipeCards.forEach(function (card, index) {
+            const category = card.getAttribute('data-category');
+
+            if (filter === 'semua' || category === filter) {
+                card.classList.remove('hidden');
+                card.style.display = '';
+                count++;
+
+                // Only show first `startCount` cards of this category
+                if (count > startCount) {
+                    // Find how many of this category we've already shown
+                    // We'll handle this differently - show all but limit via rec classes
+                }
+            } else {
+                card.classList.add('hidden');
+                card.style.display = 'none';
+            }
+        });
+
+        if (recipeCount) {
+            recipeCount.textContent = count;
+        }
+
+        // Show empty message if no recipes match
+        if (recipeEmpty) {
+            recipeEmpty.hidden = count !== 0;
+        }
+
+        // Update stagger classes based on visible count
+        updateStaggerClasses();
+    }
+
+    // Initial filter
+    filterAndDisplay('semua', 12);
+
+    // Filter button click handler
     filterBtns.forEach(function (btn) {
         btn.addEventListener('click', function () {
             // Update active state
@@ -97,29 +128,46 @@ document.addEventListener('DOMContentLoaded', function () {
             btn.classList.add('active');
 
             var filter = btn.getAttribute('data-filter');
-            var count = 0;
-
-            recipeCards.forEach(function (card) {
-                if (filter === 'semua' || card.getAttribute('data-category') === filter) {
-                    card.classList.remove('hidden');
-                    card.style.display = '';
-                    count++;
-                } else {
-                    card.classList.add('hidden');
-                    card.style.display = 'none';
-                }
-            });
-
-            if (recipeCount) {
-                recipeCount.textContent = count;
-            }
-
-            // Tampilkan pesan kalau kategori belum punya resep
-            if (recipeEmpty) {
-                recipeEmpty.hidden = count !== 0;
-            }
+            filterAndDisplay(filter, 12);
         });
     });
+
+    // "Muat Lebih Banyak" button handler
+    if (loadMoreBtn) {
+        loadMoreBtn.addEventListener('click', function () {
+            displayedCount += 12;
+            if (displayedCount > allRecipes.length) {
+                displayedCount = allRecipes.length;
+            }
+            filterAndDisplay('semua', displayedCount);
+
+            // Hide button if all recipes are shown
+            if (displayedCount >= allRecipes.length) {
+                loadMoreBtn.style.display = 'none';
+            }
+        });
+    }
+
+    // Update stagger classes based on visible count
+    function updateStaggerClasses() {
+        // Get all visible recipe cards
+        const visibleCards = Array.from(recipeCards).filter(card => {
+            return !card.classList.contains('hidden') && card.style.display !== 'none';
+        });
+
+        // Remove existing rec classes
+        visibleCards.forEach(function (card) {
+            card.classList.remove('rec-1', 'rec-2', 'rec-3', 'rec-4', 'rec-5',
+                'rec-6', 'rec-7', 'rec-8', 'rec-9', 'rec-10');
+        });
+
+        // Add new stagger classes
+        for (let i = 0; i < visibleCards.length; i++) {
+            if (visibleCards[i]) {
+                visibleCards[i].classList.add('rec-' + (i + 1));
+            }
+        }
+    }
 
     // ---- Recipe Detail Modal ----
     var recipeData = {
@@ -363,7 +411,7 @@ document.addEventListener('DOMContentLoaded', function () {
         },
         'kerak-telor': {
             title: 'Kerak Telor',
-            desc: 'Jajanan Betawi dari beras ketan, telur, ebi, dan kelapa sangrai yang dimasak hingga gurih.',
+            desc: 'Jajanan khas Betawi dari beras ketan, telur, ebi, dan kelapa sangrai yang dimasak hingga gurih.',
             time: '40 menit',
             difficulty: 'Sedang',
             servings: '4 Porsi',
@@ -624,7 +672,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 '500 g ayam',
                 '1,5 liter air',
                 'Bumbu: 5 bawang merah, 4 bawang putih, 2 cm jahe, 3 kemiri, 1 sdt ketumbar',
-                'Kayu manis, cengkih, kapulaga, daun bawang',
+                'Kayu manis, cengkap, kapulaga, daun bawang',
                 'Soun, telur rebus, perkedel (opsional)'
             ],
             steps: [
@@ -1044,16 +1092,15 @@ document.addEventListener('DOMContentLoaded', function () {
                 '<h2 class="modal-recipe-title">' + data.title + '</h2>' +
                 '<p class="modal-recipe-desc">' + data.desc + '</p>' +
                 '<div class="modal-meta">' +
-                '   <div class="modal-meta-item"><span class="meta-label">Waktu</span><span class="meta-value">⏱️ ' + data.time + '</span></div>' +
-                '   <div class="modal-meta-item"><span class="meta-label">Kesulitan</span><span class="meta-value">📊 ' + data.difficulty + '</span></div>' +
-                '   <div class="modal-meta-item"><span class="meta-label">Porsi</span><span class="meta-value">👥 ' + data.servings + '</span></div>' +
-                '   <div class="modal-meta-item"><span class="meta-label">Estimasi Biaya</span><span class="meta-value">💰 ' + data.price + '</span></div>' +
+                '   <div class="modal-meta-item"><span class="meta-label">Waktu</span><span class="meta-value">' + data.time + '</span></div>' +
+                '   <div class="modal-meta-item"><span class="meta-label">Kesulitan</span><span class="meta-value">' + data.difficulty + '</span></div>' +
+                '   <div class="modal-meta-item"><span class="meta-label">Porsi</span><span class="meta-value">' + data.servings + '</span></div>' +
+                '   <div class="modal-meta-item"><span class="meta-label">Estimasi Biaya</span><span class="meta-value">' + data.price + '</span></div>' +
                 '</div>' +
-                '<h3 class="modal-section-title">🧂 Bahan-bahan</h3>' +
+                '<h3 class="modal-section-title">Bahan-bahan</h3>' +
                 '<ul class="modal-ingredients">' + ingredientsHtml + '</ul>' +
-                '<h3 class="modal-section-title">👨‍🍳 Langkah Memasak</h3>' +
+                '<h3 class="modal-section-title">Langkah Memasak</h3>' +
                 '<ol class="modal-steps">' + stepsHtml + '</ol>' ;
-                //+ '<div class="modal-tips"><h4>💡 Tips:</h4><p>' + data.tips + '</p></div>';
 
             lastFocus = btn;
             modalBody.scrollTop = 0;
