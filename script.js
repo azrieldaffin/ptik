@@ -65,16 +65,6 @@ document.addEventListener('DOMContentLoaded', function () {
         const observer = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
                 if (entry.isIntersecting) {
-                    // Add staggered delay based on element's index within parent
-                    const parentElements = entry.target.parentElement;
-                    if (parentElements) {
-                        const siblings = parentElements.querySelectorAll('.fade-in');
-                        const index = Array.from(siblings).indexOf(entry.target);
-                        if (index > 0) {
-                            // Small staggered delay for each element
-                            entry.target.style.transitionDelay = (index * 50) + 'ms';
-                        }
-                    }
                     entry.target.classList.add('visible');
                     observer.unobserve(entry.target);
                 }
@@ -93,19 +83,6 @@ document.addEventListener('DOMContentLoaded', function () {
             el.classList.add('visible');
         });
     }
-
-    // ---- Navigation Fade-Out Transition ----
-    const navLinks = document.querySelectorAll('.navigate');
-    navLinks.forEach(function(link) {
-        link.addEventListener('click', function(e) {
-            e.preventDefault();
-            const href = this.getAttribute('href');
-            this.classList.add('fading-out');
-            setTimeout(function() {
-                window.location.href = href;
-            }, 400);
-        });
-    });
 
     // ---- Recipe Category Filter ----
     const filterBtns = document.querySelectorAll('.filter-btn');
@@ -216,13 +193,13 @@ document.addEventListener('DOMContentLoaded', function () {
                 'Masukkan santan, bumbu halus, serai dan daun ke panci.',
                 'Aduk di atas api sedang sampai santan mulai mendidih.',
                 'Masukkan daging; kecilkan api.',
-                'Masak sambil sesekali diaduk hingga kuah mengental dan daging empuk (lebih lama untuk rendang kering).',
+                'Masak sesekali diaduk hingga kuah mengental dan daging empuk (lebih lama untuk rendang kering).',
                 'Cicipi dan sajikan.'
             ],
             tips: '?'
         },
         'gulai-ikan-patin': {
-                        title: 'Gulai Ikan Patin',
+            title: 'Gulai Ikan Patin',
             desc: 'Gulai berkuah santan dengan ikan patin, rasa gurih, sedikit asam, dan wangi kunyit serta serai.',
             time: '40 menit',
             difficulty: 'Sedang',
@@ -281,7 +258,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 '150 g tepung sagu',
                 '1 putih telur (opsional)',
                 '400 ml santan',
-                'Bumbu kuah: 5 bawang merah, 3 bawang putih, 2 cm kunyit, 2 cm jahe, 2 kemiri',
+                'Bumbu kuah: 5 bawang merah, 3 bawang putih, 2 cm kunyit, 2 cm jahe, 3 cabai',
                 'Serai, garam'
             ],
             steps: [
@@ -333,7 +310,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 'Bersihkan ikan dan siapkan bumbu halus.',
                 'Campur bumbu dengan kelapa parut; balurkan pada ikan.',
                 'Bungkus rapat menggunakan daun yang tersedia, ikat.',
-                'Kukus atau rebus perlahan sekitar 1,5–2 jam hingga matang dan bumbu meresap.',
+                'Kukus atau rebus perlahan sekitar 1,5–2 jam hingga matung dan bumbu meresap.',
                 'Buka bungkus saat akan disajikan.'
             ],
             tips: '?'
@@ -517,7 +494,7 @@ document.addEventListener('DOMContentLoaded', function () {
             ],
             steps: [
                 'Bersihkan bandeng dan keluarkan daging dengan hati-hati; pisahkan duri.',
-                'Tumis bumbu halus, campur dengan daging ikan, kelapa dan telur.',
+                'Tumis bumbu halus, campurkan dengan daging ikan, kelapa dan telur.',
                 'Masukkan adonan ke kulit bandeng atau bentuk memanjang.',
                 'Bungkus/oles daun, panggang sambil dibalik hingga matang.',
                 'Sajikan hangat.'
@@ -569,7 +546,7 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'sei-sapi': {
-                        title: 'Se\'i Sapi',
+            title: 'Se\'i Sapi',
             desc: 'Daging sapi berbumbu yang dimasak perlahan dengan aroma asap; versi rumahan memakai panggangan atau oven.',
             time: '45 menit',
             difficulty: 'Sedang',
@@ -615,7 +592,7 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'juhu-umbut-rotan': {
-                        title: 'Juhu Umbut Rotan',
+            title: 'Juhu Umbut Rotan',
             desc: 'Sayur tradisional dari umbut rotan yang dimasak dengan santan dan bumbu, memiliki rasa khas dan tekstur lembut.',
             time: '45 menit',
             difficulty: 'Sedang',
@@ -682,8 +659,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'nasi-subut': {
-,
-,
             title: 'Nasi Subut',
             desc: 'Nasi berwarna ungu dari campuran ubi ungu, sering disajikan dengan lauk sederhana dan sayuran.',
             time: '40 menit',
@@ -707,8 +682,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'tinutuan': {
-,
-,
             title: 'Tinutuan (Bubur Manado)',
             desc: 'Bubur nasi dengan labu, jagung, dan sayuran hijau, dikenal sebagai sarapan hangat yang kaya sayur.',
             time: '50 menit',
@@ -733,8 +706,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'kaledo': {
-,
-,
             title: 'Kaledo',
             desc: 'Sup tulang kaki sapi dengan kuah asam pedas yang segar; sajian khas Donggala/Palu.',
             time: '2 jam',
@@ -759,8 +730,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'coto-makassar': {
-,
-,
             title: 'Coto Makassar',
             desc: 'Sup daging dan jeroan (opsional) dengan kuah kacang serta rempah yang kaya, disajikan dengan ketupat atau nasi.',
             time: '90 menit',
@@ -775,7 +744,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 'Ketumbar, jintan, serai, daun salam, garam'
             ],
             steps: [
-                'Rebus daging hingga empuk, potong kecil dan simpan kaldu.',
+                'Rebus daging hingga empot, potong kecil dan simpan kaldu.',
                 'Haluskan kacang dan bumbu; tumis hingga harum.',
                 'Masukkan tumisan ke kaldu, aduk rata.',
                 'Masukkan daging dan masak hingga kuah beraroma.',
@@ -784,8 +753,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'sinonggi': {
-,
-,
             title: 'Sinonggi',
             desc: 'Makanan berbahan sagu yang disiram air panas hingga menjadi papeda kental, disantap bersama kuah ikan atau sayur.',
             time: '35 menit',
@@ -809,8 +776,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'binte-biluhuta': {
-,
-,
             title: 'Binte Biluhuta',
             desc: 'Sup jagung khas Gorontalo dengan ikan atau udang, kelapa parut, dan rasa segar dari jeruk.',
             time: '35 menit',
@@ -835,8 +800,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'jepa': {
-,
-,
             title: 'Jepa',
             desc: 'Roti pipih tradisional dari sagu dan kelapa, dipanggang di wajan datar; dapat disantap dengan ikan atau gula.',
             time: '30 menit',
@@ -860,8 +823,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'papeda-kuah-kuning': {
-,
-,
             title: 'Papeda dan Ikan Kuah Kuning',
             desc: 'Papeda bertekstur kenyal dari sagu dipadukan dengan kuah ikan berbumbu kunyit, serai, dan jeruk.',
             time: '40 menit',
@@ -885,8 +846,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'gohu-ikan': {
-,
-,
             title: 'Gohu Ikan',
             desc: 'Olahan ikan segar berbumbu jeruk, cabai, bawang, dan kemangi; dikenal sebagai sashimi-style lokal, gunakan ikan sangat segar dan penanganan higienis.',
             time: '20 menit',
@@ -911,8 +870,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ikan-bakar-manokwari': {
-,
-,
             title: 'Ikan Bakar Manokwari',
             desc: 'Ikan bakar yang disajikan dengan sambal cabai merah dan bawang yang pedas segar.',
             time: '40 menit',
@@ -935,9 +892,7 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ikan-kuah-asam': {
-,
-,
-            title: 'Ikan Kuah Asam',
+            title: 'Ikuah Asam',
             desc: 'Sup ikan segar dengan kuah bening, tomat, jeruk, dan rempah sederhana yang ringan.',
             time: '30 menit',
             difficulty: 'Mudah',
@@ -961,8 +916,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'papeda': {
-,
-,
             title: 'Papeda',
             desc: 'Makanan pokok berbahan sagu yang dimasak dengan air panas hingga bening, kental, dan kenyal.',
             time: '15 menit',
@@ -985,8 +938,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'sagu-lempeng': {
-,
-,
             title: 'Sagu Lempeng',
             desc: 'Camilan sagu yang dipanggang dalam cetakan atau wajan hingga padat dan kering, cocok disantap dengan teh.',
             time: '35 menit',
@@ -1010,8 +961,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ikan-bakar-rica': {
-,
-,
             title: 'Ikan Bakar Rica',
             desc: 'Ikan bakar dengan sambal rica berbahan cabai, bawang, dan tomat yang kuat.',
             time: '40 menit',
@@ -1034,8 +983,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ikan-panggang-sayur-lokal': {
-,
-,
             title: 'Udang/Ikan Panggang dengan Sayur Lokal',
             desc: 'Hidangan sederhana yang memadukan protein panggang dengan sayuran lokal; resep rumahan ini menyesuaikan bahan yang mudah ditemukan.',
             time: '35 menit',
@@ -1106,7 +1053,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 '<ul class="modal-ingredients">' + ingredientsHtml + '</ul>' +
                 '<h3 class="modal-section-title">👨‍🍳 Langkah Memasak</h3>' +
                 '<ol class="modal-steps">' + stepsHtml + '</ol>' ;
-                //+ '<div class="modal-tips"><h4>💡 Tips:</h4><p>' + data.tips + '</p></div>'; 
+                //+ '<div class="modal-tips"><h4>💡 Tips:</h4><p>' + data.tips + '</p></div>';
 
             lastFocus = btn;
             modalBody.scrollTop = 0;
@@ -1152,7 +1099,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ---- Link dari beranda ----
     // resep.html?kategori=minuman  -> langsung memfilter kategori
-    // resep.html#rendang           -> langsung membuka detail rendang
+    // resep.html#rendang           -> langsung membuka detail resep
     var kategori = new URLSearchParams(window.location.search).get('kategori');
     if (kategori) {
         filterBtns.forEach(function (b) {
