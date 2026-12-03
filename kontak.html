@@ -1,8 +1,286 @@
 <!DOCTYPE html>
 <html lang="id">
-
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubungi Kami - Dapur Nusantara</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
 <body>
-  <a href="index.html">Beranda</a>
-</body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">🍛</span>
+                <span class="logo-text">Dapur <span class="logo-accent">Nusantara</span></span>
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Beranda</a></li>
+                <li><a href="tentang.html" class="nav-link">Tentang</a></li>
+                <li><a href="resep.html" class="nav-link">Resep</a></li>
+                <li><a href="kontak.html" class="nav-link active">Kontak</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu navigasi">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
 
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <h1 class="page-header-title fade-in">Hubungi Kami</h1>
+            <p class="page-header-desc fade-in">Kami senang mendengar dari Anda! Silakan hubungi kami kapan saja.</p>
+            <div class="breadcrumb fade-in">
+                <a href="index.html">Beranda</a>
+                <span>/</span>
+                <span>Kontak</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-container fade-in">
+                    <h2 class="contact-form-title">Kirim Pesan</h2>
+                    <p class="contact-form-desc">Punya pertanyaan, saran, atau ingin berbagi resep? Isi formulir di bawah ini dan kami akan segera merespons.</p>
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nama Lengkap <span class="required">*</span></label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Masukkan nama lengkap Anda" required>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Alamat Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="contoh@email.com" required>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subjek <span class="required">*</span></label>
+                            <select id="subject" name="subject" class="form-input form-select" required>
+                                <option value="">Pilih subjek pesan</option>
+                                <option value="pertanyaan">Pertanyaan Umum</option>
+                                <option value="saran">Saran & Masukan</option>
+                                <option value="resep">Berbagi Resep</option>
+                                <option value="kerjasama">Kerja Sama</option>
+                                <option value="lainnya">Lainnya</option>
+                            </select>
+                            <span class="form-error" id="subjectError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Pesan <span class="required">*</span></label>
+                            <textarea id="message" name="message" class="form-input form-textarea" placeholder="Tulis pesan Anda di sini..." rows="5" required></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Kirim Pesan ✉️</button>
+                    </form>
+                    <!-- Success Message -->
+                    <div class="form-success" id="formSuccess" style="display: none;">
+                        <div class="success-icon">✅</div>
+                        <h3>Pesan Terkirim!</h3>
+                        <p>Terima kasih telah menghubungi kami. Kami akan membalas pesan Anda dalam waktu 1-2 hari kerja.</p>
+                        <button class="btn btn-outline" id="resetFormBtn">Kirim Pesan Lagi</button>
+                    </div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-container fade-in">
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">Informasi Kontak</h3>
+                        <p class="contact-info-desc">Anda juga dapat menghubungi kami melalui informasi di bawah ini.</p>
+
+                        <div class="contact-info-items">
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">📧</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@dapurnusantara.id</p>
+                                    <p>support@dapurnusantara.id</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">📞</div>
+                                <div>
+                                    <h4>Telepon</h4>
+                                    <p>+62 812 3456 7890</p>
+                                    <p>+62 21 5555 1234</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">📍</div>
+                                <div>
+                                    <h4>Alamat</h4>
+                                    <p>Jl. Kuliner Nusantara No. 17</p>
+                                    <p>Jakarta Selatan, DKI Jakarta 12345</p>
+                                </div>
+                            </div>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon">🕐</div>
+                                <div>
+                                    <h4>Jam Operasional</h4>
+                                    <p>Senin - Jumat: 08.00 - 17.00 WIB</p>
+                                    <p>Sabtu: 09.00 - 14.00 WIB</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <h4>Ikuti Kami</h4>
+                            <div class="contact-social-links">
+                                <a href="#" class="social-link-lg" aria-label="Instagram">📷<span>Instagram</span></a>
+                                <a href="#" class="social-link-lg" aria-label="Facebook">📘<span>Facebook</span></a>
+                                <a href="#" class="social-link-lg" aria-label="YouTube">▶️<span>YouTube</span></a>
+                                <a href="#" class="social-link-lg" aria-label="TikTok">🎵<span>TikTok</span></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section map-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">Lokasi</span>
+                <h2 class="section-title">Temukan Kami</h2>
+                <p class="section-desc">Kunjungi kantor kami di Jakarta Selatan</p>
+            </div>
+            <div class="map-container fade-in">
+                <div class="map-placeholder">
+                    <div class="map-placeholder-content">
+                        <span class="map-icon">🗺️</span>
+                        <h3>Google Maps</h3>
+                        <p>Jl. Kuliner Nusantara No. 17, Jakarta Selatan</p>
+                        <p class="map-note">Peta interaktif akan ditampilkan di sini</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Pertanyaan yang Sering Diajukan</h2>
+                <p class="section-desc">Temukan jawaban atas pertanyaan yang paling umum di sini.</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah semua resep di Dapur Nusantara gratis?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, semua resep yang tersedia di Dapur Nusantara dapat diakses secara gratis. Kami berkomitmen untuk menyebarkan kekayaan kuliner Indonesia kepada siapa saja tanpa biaya.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Bisakah saya mengirimkan resep saya sendiri?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Tentu saja! Kami sangat menghargai kontribusi dari para pecinta kuliner. Silakan kirimkan resep Anda melalui formulir kontak di atas dengan memilih subjek "Berbagi Resep". Tim kami akan meninjau dan mempublikasikannya.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah resep-resep ini sudah diuji coba?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, setiap resep yang kami publikasikan telah melalui proses verifikasi dan pengujian oleh tim kami. Kami memastikan bahwa langkah-langkah dan takaran bumbu yang disajikan akurat dan mudah diikuti.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Bagaimana jika saya kesulitan mengikuti resep?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Jangan khawatir! Anda dapat menghubungi kami melalui formulir kontak atau media sosial kami. Tim kami dengan senang hati akan membantu menjawab pertanyaan seputar resep dan memberikan tips tambahan.</p>
+                    </div>
+                </div>
+                <div class="faq-item fade-in">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Apakah Dapur Nusantara menerima kerja sama?</span>
+                        <span class="faq-toggle">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Ya, kami terbuka untuk berbagai bentuk kerja sama yang sejalan dengan misi kami dalam melestarikan kuliner Indonesia. Silakan hubungi kami melalui formulir kontak dengan memilih subjek "Kerja Sama" untuk mendiskusikan peluang kolaborasi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🍛</span>
+                        <span class="logo-text">Dapur <span class="logo-accent">Nusantara</span></span>
+                    </div>
+                    <p class="footer-desc">Menjelajahi dan melestarikan kekayaan kuliner Indonesia melalui resep-resep autentik dari berbagai daerah.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="YouTube">▶️</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Navigasi</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="resep.html">Resep Masakan</a></li>
+                        <li><a href="kontak.html">Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Kategori Resep</h4>
+                    <ul class="footer-links">
+                        <li><a href="resep.html">Makanan Berat</a></li>
+                        <li><a href="resep.html">Makanan Ringan</a></li>
+                        <li><a href="resep.html">Minuman</a></li>
+                        <li><a href="resep.html">Dessert</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Hubungi Kami</h4>
+                    <ul class="footer-contact">
+                        <li>📧 info@dapurnusantara.id</li>
+                        <li>📞 +62 812 3456 7890</li>
+                        <li>📍 Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dapur Nusantara. Dibuat dengan ❤️ oleh Kelompok 2 — UAS PTIK.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+    <script src="script.js"></script>
+</body>
 </html>
+
