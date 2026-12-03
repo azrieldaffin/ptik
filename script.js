@@ -65,6 +65,16 @@ document.addEventListener('DOMContentLoaded', function () {
         const observer = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
                 if (entry.isIntersecting) {
+                    // Add staggered delay based on element's index within parent
+                    const parentElements = entry.target.parentElement;
+                    if (parentElements) {
+                        const siblings = parentElements.querySelectorAll('.fade-in');
+                        const index = Array.from(siblings).indexOf(entry.target);
+                        if (index > 0) {
+                            // Small staggered delay for each element
+                            entry.target.style.transitionDelay = (index * 50) + 'ms';
+                        }
+                    }
                     entry.target.classList.add('visible');
                     observer.unobserve(entry.target);
                 }
