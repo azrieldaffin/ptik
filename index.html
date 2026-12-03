@@ -3,11 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Infokan Resep - Cita Rasa Warisan Indonesia</title>
+    <title>Infokan Resep - Warisan Kuliner Nusantara</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Perbedaan tipografi spesifik untuk halaman Beranda */
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            letter-spacing: -0.01em;
+        }
+        h1, h2, h3, .section-title, .hero-title, .recipe-card-title {
+            font-family: 'Lora', serif;
+        }
+    </style>
 </head>
 <body>
     <!-- Navigation -->
@@ -32,15 +42,15 @@
     </nav>
 
     <!-- Hero Section -->
-    <section class="hero" id="hero">
-        <img src="images/hero-bg.webp" alt="Latar belakang makanan Indonesia" class="hero-background">
+    <section class="hero hero-home" id="hero">
+        <div class="hero-overlay"></div>
         <div class="hero-content">
             <p class="hero-subtitle fade-in">Selamat Datang di</p>
             <h1 class="hero-title fade-in">Infokan Resep</h1>
             <p class="hero-description fade-in">Menjelajahi kekayaan kuliner Indonesia dari Sabang sampai Merauke. Temukan resep autentik, cerita di balik masakan, dan keajaiban rasa yang telah diwariskan turun-temurun.</p>
             <div class="hero-buttons fade-in">
                 <a href="resep.html" class="btn btn-primary">Jelajahi Resep</a>
-                <a href="" class="btn btn-secondary">Tentang Kami</a>
+                <a href="tentang.html" class="btn btn-secondary">Tentang Kami</a>
             </div>
         </div>
         <div class="hero-scroll-indicator">
@@ -53,81 +63,81 @@
     <section class="section featured-section" id="featured">
         <div class="container">
             <div class="section-header fade-in">
-                <span class="section-tag">Pilihan Terbaik</span>
-                <h2 class="section-title">Resep Unggulan Kami</h2>
-                <p class="section-desc">Hidangan-hidangan istimewa yang telah menjadi kebanggaan kuliner Indonesia di mata dunia.</p>
+                <span class="section-tag">Unggulan Terbaru</span>
+                <h2 class="section-title">Resep Paling Disukai</h2>
+                <p class="section-desc">Koleksi pilihan yang paling banyak dicoba oleh komunitas kami di seluruh Indonesia.</p>
             </div>
             <div class="featured-grid">
                 <!-- Card 1 -->
                 <div class="recipe-card fade-in">
                         <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Istimewa</span>
+                        <span class="recipe-card-badge">🍛 tradisional</span>
                         <div class="recipe-card-overlay">
                             <img src="images/rendang-daging-sapi.png" alt="Rendang Daging Sapi" width="350">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h3 class="recipe-card-title">Rendang Daging Sapi</h3>
-                        <p class="recipe-card-desc">Rendang merupakan salah satu makanan khas Sumatera Barat yang terkenal dengan kekayaan rempahnya.</p>
+                        <h3 class="recipe-card-title">Rendang Daging Sapi Betawi</h3>
+                        <p class="recipe-card-desc">Rendang khas Minang dengan aroma rempah kaya dan daging yang lembut menyerap bumbu.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 3-4 jam</span>
-                            <span class="meta-item">📊 Sulit</span>
+                            <span class="meta-item">⏱ 3-4 jam</span>
+                            <span class="meta-item">🔥 Sulit</span>
                         </div>
-                        <a href="resep.html#rendang-daging-sapi" class="btn btn-outline btn-sm">Lihat Resep</a>
+                        <a href="resep.html#rendang-daging-sapi" class="btn btn-outline btn-sm">Lihat Cara Memasak</a>
                     </div>
                 </div>
                 <!-- Card 2 -->
                 <div class="recipe-card fade-in">
                         <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Favorit</span>
+                        <span class="recipe-card-badge">🔥 goreng</span>
                         <div class="recipe-card-overlay">
                             <img src="images/ayam-bakar-kecap.png" alt="Ayam Bakar Kecap" width="350">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h3 class="recipe-card-title">Ayam Bakar Kecap</h3>
-                        <p class="recipe-card-desc">Ayam bakar kecap merupakan hidangan khas Indonesia yang memiliki cita rasa manis, gurih, dan sedikit smoky.</p>
+                        <h3 class="recipe-card-title">Ayam Bakar Kecap Spesial</h3>
+                        <p class="recipe-card-desc">Coklat gula kecap yang mengental, lapisan ayam luar garing dan manis dengan lada hitam.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 60 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
+                            <span class="meta-item">⏱ 60 menit</span>
+                            <span class="meta-item">🔧 Mudah</span>
                         </div>
-                        <a href="resep.html#ayam-bakar-kecap" class="btn btn-outline btn-sm">Lihat Resep</a>
+                        <a href="resep.html#ayam-bakar-kecap" class="btn btn-outline btn-sm">Coba Sekarang</a>
                     </div>
                 </div>
                 <!-- Card 3 -->
                 <div class="recipe-card fade-in">
                         <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Segar</span>
+                        <span class="recipe-card-badge">🧊 segar</span>
                         <div class="recipe-card-overlay">
                             <img src="images/es-cendol.svg" alt="Es Cendol Dawet" width="350">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h3 class="recipe-card-title">Es Cendol Dawet</h3>
-                        <p class="recipe-card-desc">Butiran cendol hijau kenyal dengan santan segar dan gula merah cair. Menyegarkan di cuaca panas.</p>
+                        <h3 class="recipe-card-title">Es Cendol Dawet Legendaris</h3>
+                        <p class="recipe-card-desc">Cendol hijau dengan santan kental, gula merah, dan daun pandan yang wangi.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 25 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
+                            <span class="meta-item">⏱ 25 menit</span>
+                            <span class="meta-item">✅ Praktis</span>
                         </div>
-                        <a href="resep.html#es-cendol" class="btn btn-outline btn-sm">Lihat Resep</a>
+                        <a href="resep.html#es-cendol" class="btn btn-outline btn-sm">Resep Ini</a>
                     </div>
                 </div>
                 <!-- Card 4 -->
                 <div class="recipe-card fade-in">
                         <div class="recipe-card-image">
-                        <span class="recipe-card-badge">Klasik</span>
+                        <span class="recipe-card-badge">🥬 segar</span>
                         <div class="recipe-card-overlay">
                             <img src="images/capcay-kuah-seafood.png" alt="Capcay Kuah Seafood" width="350">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <h3 class="recipe-card-title">Capcay Kuah Seafood</h3>
-                        <p class="recipe-card-desc">Capcay kuah seafood merupakan hidangan yang menggabungkan berbagai jenis sayuran dengan tambahan udang.</p>
+                        <h3 class="recipe-card-title">Capcay Kuah Seafood Laut</h3>
+                        <p class="recipe-card-desc">Campuran udang, jamur, dan sayuran dalam kuah kental dengan bumbu kacang pedas.</p>
                         <div class="recipe-card-meta">
-                            <span class="meta-item">⏱️ 30 menit</span>
-                            <span class="meta-item">📊 Mudah</span>
+                            <span class="meta-item">⏱ 30 menit</span>
+                            <span class="meta-item">⚡ Cepat</span>
                         </div>
-                        <a href="resep.html#capcay-kuah-seafood" class="btn btn-outline btn-sm">Lihat Resep</a>
+                        <a href="resep.html#capcay-kuah-seafood" class="btn btn-outline btn-sm">Nikmati Sekarang</a>
                     </div>
                 </div>
             </div>
@@ -138,33 +148,33 @@
     <section class="section categories-section">
         <div class="container">
             <div class="section-header fade-in">
-                <span class="section-tag">Kategori</span>
-                <h2 class="section-title">Jelajahi Berdasarkan Kategori</h2>
-                <p class="section-desc">Temukan berbagai jenis hidangan sesuai selera dan suasana hati Anda.</p>
+                <span class="section-tag">Temukan Sesuatu</span>
+                <h2 class="section-title">Berdasarkan Kategori &amp; Waktu</h2>
+                <p class="section-desc">Bosan dengan pilihan yang sama? Jelajahi resep berdasarkan tipe hidangan atau durasi memasak.</p>
             </div>
             <div class="categories-grid">
                 <a href="resep.html?kategori=makanan-berat" class="category-card fade-in">
-                    <div class="category-icon" style="">🍛</div>
+                    <div class="category-icon" style="--icon: '🍛';"></div>
                     <h3 class="category-title">Makanan Berat</h3>
-                    <p class="category-desc">Hidangan utama yang mengenyangkan seperti nasi goreng, rendang, dan soto.</p>
-                    <span class="category-count">12+ Resep</span>   
+                    <p class="category-desc">Hidangan utama mengenyangkan seperti nasi goreng, rendang, dan soto untuk keluarga.</p>
+                    <span class="category-count">12+ Resep</span>
                 </a>
                 <a href="resep.html?kategori=makanan-ringan" class="category-card fade-in">
-                    <div class="category-icon" style="">🍘</div>
+                    <div class="category-icon" style="--icon: '🍢';"></div>
                     <h3 class="category-title">Makanan Ringan</h3>
-                    <p class="category-desc">Camilan dan gorengan khas Indonesia untuk menemani waktu santai Anda.</p>
+                    <p class="category-desc">Camilan gorengan khas Indonesia untuk menemani kopi atau teh santai.</p>
                     <span class="category-count">8+ Resep</span>
                 </a>
                 <a href="resep.html?kategori=minuman" class="category-card fade-in">
-                    <div class="category-icon" style="">🥤</div>
+                    <div class="category-icon" style="--icon: '🥤';"></div>
                     <h3 class="category-title">Minuman</h3>
-                    <p class="category-desc">Minuman tradisional yang menyegarkan dari berbagai daerah di Indonesia.</p>
+                    <p class="category-desc">Minuman tradisional menyegarkan seperti es cendol, dodol, atau kopi tubruk.</p>
                     <span class="category-count">6+ Resep</span>
                 </a>
                 <a href="resep.html?kategori=dessert" class="category-card fade-in">
-                    <div class="category-icon" style="">🍮</div>
+                    <div class="category-icon" style="--icon: '🍮';"></div>
                     <h3 class="category-title">Dessert</h3>
-                    <p class="category-desc">Hidangan penutup manis dan lezat khas Nusantara yang memanjakan lidah.</p>
+                    <p class="category-desc">Resep dessert khas Indonesia seperti klepon, lapis, atau es kelapa muda.</p>
                     <span class="category-count">5+ Resep</span>
                 </a>
             </div>
@@ -176,24 +186,24 @@
         <div class="container">
             <div class="about-teaser fade-in">
                 <div class="about-teaser-content">
-                    <span class="section-tag">Tentang Kami</span>
-                    <h2 class="section-title">Melestarikan Warisan Kuliner Indonesia</h2>
-                    <p class="about-teaser-text">Infokan Resep hadir sebagai jembatan antara generasi muda dan warisan kuliner leluhur. Kami percaya bahwa setiap masakan Indonesia memiliki cerita, sejarah, dan filosofi yang layak dilestarikan.</p>
-                    <a href="" class="btn btn-primary">Kenali Kami Lebih Dekat</a>
+                    <span class="section-tag">Bicarakan dengan Kami</span>
+                    <h2 class="section-title">Mengapa Infokan Resep Berbeda?</h2>
+                    <p class="about-teaser-text">Kami tidak sekadar kumpulan resep. Setiap hidangan dilengkapi dengan cerita daerah, teknik memasak turun-temurun, dan tips agar hasnya memuaskan lidah Anda.</p>
+                    <a href="tentang.html" class="btn btn-primary">Baca Cerita Lengkap</a>
                 </div>
                 <div class="about-teaser-visual">
                     <div class="about-visual-card">
                         <div class="visual-item">
-                            <span class="visual-number">50+</span>
-                            <span class="visual-label">Resep Autentik</span>
+                            <span class="visual-number">500+</span>
+                            <span class="visual-label">Langkah Detail</span>
                         </div>
                         <div class="visual-item">
-                            <span class="visual-number">34</span>
-                            <span class="visual-label">Provinsi Terwakili</span>
+                            <span class="visual-number">17</span>
+                            <span class="visual-label">Provinsi Asal</span>
                         </div>
                         <div class="visual-item">
-                            <span class="visual-number">100%</span>
-                            <span class="visual-label">Cita Rasa Nusantara</span>
+                            <span class="visual-number">3Menit</span>
+                            <span class="visual-label">Aktifitas Praktis</span>
                         </div>
                     </div>
                 </div>
@@ -205,9 +215,9 @@
     <section class="section cta-section">
         <div class="container">
             <div class="cta-content fade-in">
-                <h2 class="cta-title">Siap Memasak Hari Ini?</h2>
-                <p class="cta-desc">Jelajahi koleksi resep kami dan temukan hidangan favoritmu. Dari yang mudah hingga yang menantang, semuanya ada di sini!</p>
-                <a href="resep.html" class="btn btn-primary btn-lg">Mulai Memasak 🍳</a>
+                <h2 class="cta-title">Buka Oven, Buka Resep</h2>
+                <p class="cta-desc">Temukan menu baru setiap minggu. Dari andongan sampai rendang, sajikan keajaiban rasa Indonesia di meja Anda.</p>
+                <a href="resep.html" class="btn btn-primary btn-lg">Mulai Eksplor</a>
             </div>
         </div>
     </section>
@@ -215,16 +225,49 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
+            <div class="footer-grid">
                 <div class="footer-col">
-                    <h4 class="footer-heading">Hubungi Kami</h4>
-                    <ul class="footer-contact">
-                        <li>📧 info@infokanresep.id</li>
-                        <li>📞 +62 812 3456 789</li>
-                        <li>📍 Depok, Jawa Barat</li>
+                    <div class="footer-logo">
+                        <span class="logo-icon">🍛</span>
+                        <span class="logo-text">Infokan<span class="logo-accent">Resep</span></span>
+                    </div>
+                    <p class="footer-desc">Menelusuri jejak kuliner Indonesia lewat resep yang kami kumpulkan dari setiap lengok dunia.</p>
+                    <div class="footer-social">
+                        <a href="https://instagram.com" class="social-link" aria-label="Instagram">Instagram</a>
+                        <a href="https://facebook.com" class="social-link" aria-label="Facebook">Facebook</a>
+                        <a href="https://youtube.com" class="social-link" aria-label="YouTube">YouTube</a>
+                        <a href="https://tiktok.com" class="social-link" aria-label="TikTok">TikTok</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Ikuti Kami</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="resep.html">Semua Resep</a></li>
+                        <li><a href="kontak.html">Kolaborasi</a></li>
                     </ul>
                 </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Kategori Populer</h4>
+                    <ul class="footer-links">
+                        <li><a href="resep.html">Menu Khas Ibu</a></li>
+                        <li><a href="resep.html">Resep Cepat Saji</a></li>
+                        <li><a href="resep.html">Masakan Pagi</a></li>
+                        <li><a href="resep.html">Pajanan Tradisional</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4 class="footer-heading">Resepsiku</h4>
+                    <ul class="footer-contact">
+                        <li>📧 kerja@infokanresep.id</li>
+                        <li>📞 +62 812 3456 7890</li>
+                        <li>📍 Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+            </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Infokan Resep | Kelompok 2</p>
+                <p>&copy; 2026 Infokan Resep | Dibuat dengan ❤️ di Jakarta</p>
             </div>
         </div>
     </footer>

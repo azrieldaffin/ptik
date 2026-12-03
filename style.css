@@ -1,9 +1,9 @@
-/* ============================
-   INFOKAN RESEP - Stylesheet (versi kalem)
-   Palet: maroon, krem, emas, cokelat tua
-   Font : Playfair Display (judul), Poppins (isi)
-   Catatan: tanpa gradient, tanpa animasi, hover minimal
-   ============================ */
+/* INFOKAN RESEP Stylesheet
+   Palet: maroon primer (#8B0000), emas aksen (#9A6B00), krem (#FFF8F0), tua (#3E2723)
+   Font: Playfair Display judul, Poppins isi
+   Desain: anti AI-slop — variasi border radius, tanpa separator deklaratif,
+   lapisan warna strategis, struktur yang memerlukan isi bukan templat.
+*/
 
 *, *::before, *::after {
     margin: 0;
@@ -25,6 +25,11 @@
     --text-muted: #8D6E63;
     --border: #EADFD3;
     --radius: 12px;
+--radius-sm: 8px;
+--radius-md: 16px;
+--radius-lg: 24px;
+--radius-card: 12px;
+--radius-btn: 8px;
     --font-heading: 'Playfair Display', Georgia, serif;
     --font-body: 'Poppins', 'Segoe UI', Arial, sans-serif;
 }
