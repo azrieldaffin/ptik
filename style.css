@@ -424,7 +424,9 @@ button:focus-visible {
 }
 
 .category-card {
-    display: block;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 24px 20px;
     text-align: center;
     background: var(--white);
@@ -448,9 +450,13 @@ button:focus-visible {
     margin: 0 auto 12px;
     background: var(--cream-dark);
     border-radius: 50%;
-    font-size: 1.6rem;
-    line-height: 1;
     transition: transform 0.3s ease;
+}
+
+.category-icon svg {
+    width: 24px;
+    height: 24px;
+    color: var(--primary);
 }
 
 .category-card:hover .category-icon {
@@ -526,6 +532,16 @@ button:focus-visible {
     font-size: 0.9rem;
     color: var(--text-light);
     text-align: right;
+}
+
+.visual-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    color: var(--primary);
+    flex-shrink: 0;
 }
 
 /* ---- CTA ---- */

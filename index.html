@@ -73,7 +73,7 @@
                     <div class="recipe-card-image">
                         <span class="recipe-card-badge">☕ Aceh</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/ACEH.png" alt="Mie Aceh" width="350" loading="lazy">
+                            <img src="images/ACEH.png" alt="Mie Aceh" width="350" loading="lazy" decoding="async"
                         </div>
                     </div>
                     <div class="recipe-card-body">
@@ -91,7 +91,7 @@
                     <div class="recipe-card-image">
                         <span class="recipe-card-badge">🔥 Minang</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/SUMBAR.png" alt="Rendang" width="350" loading="lazy">
+                            <img src="images/SUMBAR.png" alt="Rendang" width="350" loading="lazy" decoding="async"
                         </div>
                     </div>
                     <div class="recipe-card-body">
@@ -109,7 +109,7 @@
                     <div class="recipe-card-image">
                         <span class="recipe-card-badge">🐟 Riau</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/RIAU.png" alt="Gulai Ikan Patin" width="350" loading="lazy">
+                            <img src="images/RIAU.png" alt="Gulai Ikan Patin" width="350" loading="lazy" decoding="async"
                         </div>
                     </div>
                     <div class="recipe-card-body">
@@ -127,7 +127,7 @@
                     <div class="recipe-card-image">
                         <span class="recipe-card-badge">🍃 Sumatera Selatan</span>
                         <div class="recipe-card-overlay">
-                            <img src="images/SUMSEL.png" alt="Pempek" width="350" loading="lazy">
+                            <img src="images/SUMSEL.png" alt="Pempek" width="350" loading="lazy" decoding="async"
                         </div>
                     </div>
                     <div class="recipe-card-body">
@@ -154,13 +154,23 @@
             </div>
             <div class="categories-grid">
                 <a href="resep.html?kategori=makanan-berat" class="category-card fade-in">
-                    <div class="category-icon" style="--icon: '🍛';"></div>
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M2 12v20l8-16 8 16V12"/>
+                        </svg>
+                    </div>
                     <h3 class="category-title">Hidangan Utama</h3>
                     <p class="category-desc">Hidangan utama mengenyangkan seperti nasi goreng, rendang, dan soto untuk keluarga.</p>
                     <span class="category-count">39 Resep</span>
                 </a>
                 <a href="resep.html?kategori=makanan-ringan" class="category-card fade-in">
-                    <div class="category-icon" style="--icon: '🍢';"></div>
+                    <div class="category-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 12h8"/>
+                            <path d="M12 8v8"/>
+                        </svg>
+                    </div>
                     <h3 class="category-title">Camilan Khas</h3>
                     <p class="category-desc">Camilan gorengan khas Indonesia untuk menemani kopi atau teh santai.</p>
                     <span class="category-count">8 Resep</span>
@@ -182,14 +192,33 @@
                 <div class="about-teaser-visual">
                     <div class="about-visual-card">
                         <div class="visual-item">
+                            <div class="visual-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"/>
+                                    <line x1="2" y1="8" x2="22" y2="8"/>
+                                </svg>
+                            </div>
                             <span class="visual-number">47</span>
                             <span class="visual-label">Resep Lengkap</span>
                         </div>
                         <div class="visual-item">
+                            <div class="visual-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
                             <span class="visual-number">5</span>
-                            <span class="visual-label">Provinsi Terjadi</span>
+                            <span class="visual-label">Provinsi Nusantara</span>
                         </div>
                         <div class="visual-item">
+                            <div class="visual-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"/>
+                                    <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                                    <line x1="12" y1="8" x2="12" y2="12"/>
+                                </svg>
+                            </div>
                             <span class="visual-number">2</span>
                             <span class="visual-label">Kategori Utama</span>
                         </div>
