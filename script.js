@@ -94,6 +94,19 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
+    // ---- Navigation Fade-Out Transition ----
+    const navLinks = document.querySelectorAll('.navigate');
+    navLinks.forEach(function(link) {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const href = this.getAttribute('href');
+            this.classList.add('fading-out');
+            setTimeout(function() {
+                window.location.href = href;
+            }, 400);
+        });
+    });
+
     // ---- Recipe Category Filter ----
     const filterBtns = document.querySelectorAll('.filter-btn');
     const recipeCards = document.querySelectorAll('.recipe-card-full');
