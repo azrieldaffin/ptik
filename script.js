@@ -1,7 +1,3 @@
-/* ============================
-   Infokan Resep - Main JavaScript
-   ============================ */
-
 document.addEventListener('DOMContentLoaded', function () {
 
     // ---- Mobile Hamburger Menu ----
@@ -128,8 +124,6 @@ document.addEventListener('DOMContentLoaded', function () {
     // ---- Recipe Detail Modal ----
     var recipeData = {
         'mie-aceh': {
-            emoji: '🍚',
-            gradient: 'linear-gradient(135deg, #8B0000 0%, #9A6B00 50%, #C41E3D 100%)',
             title: 'Mie Aceh',
             desc: 'Mi kuning berbumbu rempah pekat, biasanya disajikan dengan daging atau seafood dan rasa pedas gurih.',
             time: '35 menit',
@@ -157,8 +151,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'arsik-ikan': {
-            emoji: '🐟',
-            gradient: 'linear-gradient(135deg, #8B0000 0%, #DAA520 50%, #C41E3D 100%)',
             title: 'Arsik Ikan',
             desc: 'Ikan dimasak perlahan dengan bumbu khas Batak, termasuk andaliman dan kecombrang, menghasilkan rasa gurih, segar, dan aromatik.',
             time: '50 menit',
@@ -184,8 +176,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'rendang': {
-            emoji: '🥩',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #9A6B00 50%, #DAA520 100%)',
             title: 'Rendang',
             desc: 'Daging sapi dimasak dalam santan dan rempah hingga bumbu pekat, harum, dan meresap.',
             time: '2–3 jam',
@@ -235,8 +225,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'mie-tarempa': {
-            emoji: '🍜',
-            gradient: 'linear-gradient(135deg, #8B0000 0%, #9A6B00 50%, #C41E3D 100%)',
             title: 'Mie Tarempa',
             desc: 'Mi khas Kepulauan Riau dengan ikan, cabai, dan kuah atau tumisan yang gurih pedas.',
             time: '30 menit',
@@ -261,8 +249,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'gulai-tepek-ikan': {
-            emoji: '🍛',
-            gradient: 'linear-gradient(135deg, #DAA520 0%, #C41E3D 50%, #8B0000 100%)',
             title: 'Gulai Tepek Ikan',
             desc: 'Adonan ikan dan sagu dibentuk pipih, lalu disajikan dalam kuah gulai santan berbumbu.',
             time: '50 menit',
@@ -287,8 +273,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'pempek': {
-            emoji: '🥟',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #DAA520 50%, #9A6B00 100%)',
             title: 'Pempek',
             desc: 'Olahan ikan dan sagu yang kenyal, biasanya disantap bersama kuah cuko asam manis pedas.',
             time: '60 menit',
@@ -312,8 +296,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'pendap': {
-            emoji: '🌿',
-            gradient: 'linear-gradient(135deg, #DAA520 0%, #9A6B00 50%, #8B0000 100%)',
             title: 'Pendap',
             desc: 'Ikan berbumbu dibungkus daun talas atau daun pisang dan dimasak lama hingga bumbu meresap.',
             time: '2 jam',
@@ -336,8 +318,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'seruit': {
-            emoji: '🐟',
-            gradient: 'linear-gradient(135deg, #9A6B00 0%, #8B0000 50%, #C41E3D 100%)',
             title: 'Seruit',
             desc: 'Ikan bakar yang disantap bersama sambal terasi dan lalapan; dapat ditambah tempoyak untuk cita rasa khas.',
             time: '40 menit',
@@ -361,8 +341,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'lempah-kuning': {
-            emoji: '🍲',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #DAA520 50%, #9A6B00 100%)',
             title: 'Lempah Kuning',
             desc: 'Sup ikan berkuah kuning segar dengan kunyit, cabai, dan asam, populer di Bangka-Belitung.',
             time: '35 menit',
@@ -386,8 +364,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'kerak-telor': {
-            emoji: '🍳',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #9A6B00 50%, #DAA520 100%)',
             title: 'Kerak Telor',
             desc: 'Jajanan Betawi dari beras ketan, telur, ebi, dan kelapa sangrai yang dimasak hingga gurih.',
             time: '40 menit',
@@ -411,8 +387,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'batagor': {
-            emoji: '🥟',
-            gradient: 'linear-gradient(135deg, #DAA520 0%, #C41E3D 50%, #9A6B00 100%)',
             title: 'Batagor',
             desc: 'Tahu dan adonan ikan dibentuk, digoreng, lalu disajikan dengan saus kacang gurih.',
             time: '45 menit',
@@ -437,8 +411,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'lumpia-semarang': {
-            emoji: '🌯',
-            gradient: 'linear-gradient(135deg, #8B0000 0%, #9A6B00 50%, #C41E3D 100%)',
             title: 'Lumpia Semarang',
             desc: 'Kulit tipis berisi rebung, telur, dan ayam/udang dengan rasa manis gurih.',
             time: '45 menit',
@@ -463,8 +435,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'gudeg': {
-            emoji: '🍛',
-            gradient: 'linear-gradient(135deg, #9A6B00 0%, #DAA520 50%, #C41E3D 100%)',
             title: 'Gudeg',
             desc: 'Nangka muda dimasak lama bersama santan, gula, dan rempah hingga manis gurih serta berwarna cokelat.',
             time: '2 jam',
@@ -488,8 +458,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'rawon': {
-            emoji: '🍲',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #9A6B00 50%, #DAA520 100%)',
             title: 'Rawon',
             desc: 'Sup daging berkuah hitam khas keluak, dengan rasa gurih dan aroma rempah.',
             time: '90 menit',
@@ -513,8 +481,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'sate-bandeng': {
-            emoji: '🐟',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #DAA520 50%, #9A6B00 100%)',
             title: 'Sate Bandeng',
             desc: 'Bandeng berbumbu yang diolah tanpa duri besar, dibentuk kembali dan dipanggang hingga harum.',
             time: '60 menit',
@@ -538,8 +504,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ayam-betutu': {
-            emoji: '🍗',
-            gradient: 'linear-gradient(135deg, #9A6B00 0%, #C41E3D 50%, #9A6B00 100%)',
             title: 'Ayam Betutu',
             desc: 'Ayam berbumbu base genep yang dimasak perlahan hingga empuk dan kaya aroma rempah.',
             time: '2 jam',
@@ -562,8 +526,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ayam-taliwang': {
-            emoji: '🍗',
-            gradient: 'linear-gradient(135deg, #DAA520 0%, #C41E3D 50%, #9A6B00 100%)',
             title: 'Ayam Taliwang',
             desc: 'Ayam bakar dengan sambal khas yang pedas, gurih, dan beraroma kemangi atau terasi.',
             time: '55 menit',
@@ -611,8 +573,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'bubur-pedas': {
-            emoji: '🥣',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #9A6B00 50%, #DAA520 100%)',
             title: 'Bubur Pedas',
             desc: 'Bubur beras dengan sayuran, rempah, dan kelapa sangrai; rasa hangat, gurih, dan sedikit pedas.',
             time: '60 menit',
@@ -660,8 +620,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'soto-banjar': {
-            emoji: '🍜',
-            gradient: 'linear-gradient(135deg, #C41E3D 0%, #DAA520 50%, #9A6B00 100%)',
             title: 'Soto Banjar',
             desc: 'Soto ayam berkuah bening kekuningan dengan aroma rempah, biasanya disajikan bersama perkedel atau telur.',
             time: '60 menit',
@@ -685,8 +643,6 @@ document.addEventListener('DOMContentLoaded', function () {
             tips: '?'
         },
         'ayam-cincane': {
-            emoji: '🍗',
-            gradient: 'linear-gradient(135deg, #DAA520 0%, #C41E3D 50%, #9A6B00 100%)',
             title: 'Ayam Cincane',
             desc: 'Ayam berbumbu merah khas Samarinda, dimasak hingga bumbu meresap lalu dipanggang atau dibakar.',
             time: '55 menit',
