@@ -87,13 +87,12 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ---- Recipe Category Filter ----
     const filterBtns = document.querySelectorAll('.filter-btn');
-    const recipeCards = document.querySelectorAll('.recipe-card-full');
+    const recipeCards = document.querySelectorAll('.recipe-card-full-body');
     const recipeCount = document.getElementById('recipeCount');
     const recipeEmpty = document.getElementById('recipeEmpty');
-    const loadMoreBtn = document.getElementById('loadMoreBtn');
     const recipesGrid = document.querySelector('.recipes-grid');
 
-    // Data resep lengkap (semua 47 resep)
+    // Data resep lengkap (semua 38 resep)
     const allRecipes = [
         'mie-aceh', 'arsik-ikan', 'rendang', 'gulai-ikan-patin', 'mie-tarempa',
         'gulai-tepek-ikan', 'pempek', 'pendap', 'seruit', 'lempah-kuning',
@@ -105,12 +104,13 @@ document.addEventListener('DOMContentLoaded', function () {
         'papeda', 'sagu-lempeng', 'ikan-bakar-rica', 'ikan-panggang-sayur-lokal'
     ];
 
-    // Initial display: first 12 resep
-    let displayedCount = 12;
+    // Initial display: all 38 resep
+    let displayedCount = allRecipes.length;
 
-    // Filter and show initial 12 recipes
-    function filterAndDisplay(filter = 'semua', startCount = 12) {
+    // Filter and show recipes (show all matching recipes)
+    function filterAndDisplay(filter = 'semua') {
         let count = 0;
+        let visibleIndex = 0;
 
         recipeCards.forEach(function (card, index) {
             const category = card.getAttribute('data-category');
@@ -119,12 +119,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 card.classList.remove('hidden');
                 card.style.display = '';
                 count++;
-
-                // Only show first `startCount` cards of this category
-                if (count > startCount) {
-                    // Find how many of this category we've already shown
-                    // We'll handle this differently - show all but limit via rec classes
-                }
+                visibleIndex++;
             } else {
                 card.classList.add('hidden');
                 card.style.display = 'none';
@@ -144,8 +139,8 @@ document.addEventListener('DOMContentLoaded', function () {
         updateStaggerClasses();
     }
 
-    // Initial filter
-    filterAndDisplay('semua', 12);
+    // Initial filter - show all recipes
+    filterAndDisplay('semua');
 
     // Filter button click handler
     filterBtns.forEach(function (btn) {
@@ -155,25 +150,9 @@ document.addEventListener('DOMContentLoaded', function () {
             btn.classList.add('active');
 
             var filter = btn.getAttribute('data-filter');
-            filterAndDisplay(filter, 12);
+            filterAndDisplay(filter);
         });
     });
-
-    // "Muat Lebih Banyak" button handler
-    if (loadMoreBtn) {
-        loadMoreBtn.addEventListener('click', function () {
-            displayedCount += 12;
-            if (displayedCount > allRecipes.length) {
-                displayedCount = allRecipes.length;
-            }
-            filterAndDisplay('semua', displayedCount);
-
-            // Hide button if all recipes are shown
-            if (displayedCount >= allRecipes.length) {
-                loadMoreBtn.style.display = 'none';
-            }
-        });
-    }
 
     // Update stagger classes based on visible count
     function updateStaggerClasses() {
@@ -182,14 +161,15 @@ document.addEventListener('DOMContentLoaded', function () {
             return !card.classList.contains('hidden') && card.style.display !== 'none';
         });
 
-        // Remove existing rec classes
-        visibleCards.forEach(function (card) {
-            card.classList.remove('rec-1', 'rec-2', 'rec-3', 'rec-4', 'rec-5',
-                'rec-6', 'rec-7', 'rec-8', 'rec-9', 'rec-10');
-        });
+        // Remove existing rec classes (up to rec-38)
+        for (let i = 1; i <= 38; i++) {
+            recipeCards.forEach(function (card) {
+                card.classList.remove('rec-' + i);
+            });
+        }
 
-        // Add new stagger classes
-        for (let i = 0; i < visibleCards.length; i++) {
+        // Add new stagger classes with 70ms increments (0ms-630ms)
+        for (let i = 0; i < visibleCards.length && i < 38; i++) {
             if (visibleCards[i]) {
                 visibleCards[i].classList.add('rec-' + (i + 1));
             }
@@ -1098,7 +1078,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             // Gambar modal diambil dari gambar di kartu resep.
             // Jadi kalau foto asli nanti dipasang di kartu, modal ikut berubah otomatis.
-            var card = btn.closest('.recipe-card-full');
+            var card = btn.closest('.recipe-card-full-body, .recipe-card-full');
             var cardImg = card ? card.querySelector('img') : null;
             var headerHtml = cardImg
                 ? '<div class="modal-header-image">' +
