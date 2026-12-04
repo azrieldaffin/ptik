@@ -724,15 +724,19 @@ button:focus-visible {
     position: fixed;
     inset: 0;
     z-index: 200;
-    display: none;
+    opacity: 0;
+    visibility: hidden;
     align-items: center;
     justify-content: center;
     padding: 20px;
     background: rgba(62, 39, 35, 0.6);
+    transition: opacity 0.3s ease-out, visibility 0.3s ease-out;
 }
 
 .modal.active {
     display: flex;
+    opacity: 1;
+    visibility: visible;
 }
 
 .modal-content {
@@ -745,6 +749,9 @@ button:focus-visible {
     overflow: hidden;
     background: var(--white);
     border-radius: var(--radius);
+    opacity: 0;
+    transform: scale(0.95);
+    transition: opacity 0.3s ease-out, transform 0.3s ease-out;
 }
 
 .modal-close {
@@ -1029,6 +1036,16 @@ button:focus-visible {
     transform: translateY(0);
 }
 
+/* Initial page load fade-in - elements start hidden and fade in on page load */
+.fade-initial .fade-in {
+    opacity: 0;
+}
+
+.fade-initial .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 /* ---- Hero & Page Load Animation ---- */
 .hero .fade-in,
 .section .fade-in {
@@ -1043,48 +1060,88 @@ button:focus-visible {
 }
 
 /* Staggered fade-up delays for recipe cards */
-.recipe-card-full-body {
+.recipe-card-full-body,
+.recipe-card-full.rec-1,
+.recipe-card-full.rec-2,
+.recipe-card-full.rec-3,
+.recipe-card-full.rec-4,
+.recipe-card-full.rec-5,
+.recipe-card-full.rec-6,
+.recipe-card-full.rec-7,
+.recipe-card-full.rec-8,
+.recipe-card-full.rec-9,
+.recipe-card-full.rec-10,
+.recipe-card-full.rec-11,
+.recipe-card-full.rec-12,
+.recipe-card-full.rec-13,
+.recipe-card-full.rec-14,
+.recipe-card-full.rec-15,
+.recipe-card-full.rec-16,
+.recipe-card-full.rec-17,
+.recipe-card-full.rec-18,
+.recipe-card-full.rec-19,
+.recipe-card-full.rec-20,
+.recipe-card-full.rec-21,
+.recipe-card-full.rec-22,
+.recipe-card-full.rec-23,
+.recipe-card-full.rec-24,
+.recipe-card-full.rec-25,
+.recipe-card-full.rec-26,
+.recipe-card-full.rec-27,
+.recipe-card-full.rec-28,
+.recipe-card-full.rec-29,
+.recipe-card-full.rec-30,
+.recipe-card-full.rec-31,
+.recipe-card-full.rec-32,
+.recipe-card-full.rec-33,
+.recipe-card-full.rec-34,
+.recipe-card-full.rec-35,
+.recipe-card-full.rec-36,
+.recipe-card-full.rec-37,
+.recipe-card-full.rec-38 {
+    opacity: 0;
+    transform: translateY(20px);
     transition: opacity 0.6s ease-out, transform 0.6s ease-out;
 }
 
-.recipe-card-full-body.rec-1 { transition-delay: 0ms; }
-.recipe-card-full-body.rec-2 { transition-delay: 70ms; }
-.recipe-card-full-body.rec-3 { transition-delay: 140ms; }
-.recipe-card-full-body.rec-4 { transition-delay: 210ms; }
-.recipe-card-full-body.rec-5 { transition-delay: 280ms; }
-.recipe-card-full-body.rec-6 { transition-delay: 350ms; }
-.recipe-card-full-body.rec-7 { transition-delay: 420ms; }
-.recipe-card-full-body.rec-8 { transition-delay: 490ms; }
-.recipe-card-full-body.rec-9 { transition-delay: 560ms; }
-.recipe-card-full-body.rec-10 { transition-delay: 630ms; }
-.recipe-card-full-body.rec-11 { transition-delay: 700ms; }
-.recipe-card-full-body.rec-12 { transition-delay: 770ms; }
-.recipe-card-full-body.rec-13 { transition-delay: 840ms; }
-.recipe-card-full-body.rec-14 { transition-delay: 910ms; }
-.recipe-card-full-body.rec-15 { transition-delay: 980ms; }
-.recipe-card-full-body.rec-16 { transition-delay: 1050ms; }
-.recipe-card-full-body.rec-17 { transition-delay: 1120ms; }
-.recipe-card-full-body.rec-18 { transition-delay: 1190ms; }
-.recipe-card-full-body.rec-19 { transition-delay: 1260ms; }
-.recipe-card-full-body.rec-20 { transition-delay: 1330ms; }
-.recipe-card-full-body.rec-21 { transition-delay: 1400ms; }
-.recipe-card-full-body.rec-22 { transition-delay: 1470ms; }
-.recipe-card-full-body.rec-23 { transition-delay: 1540ms; }
-.recipe-card-full-body.rec-24 { transition-delay: 1610ms; }
-.recipe-card-full-body.rec-25 { transition-delay: 1680ms; }
-.recipe-card-full-body.rec-26 { transition-delay: 1750ms; }
-.recipe-card-full-body.rec-27 { transition-delay: 1820ms; }
-.recipe-card-full-body.rec-28 { transition-delay: 1890ms; }
-.recipe-card-full-body.rec-29 { transition-delay: 1960ms; }
-.recipe-card-full-body.rec-30 { transition-delay: 2030ms; }
-.recipe-card-full-body.rec-31 { transition-delay: 2100ms; }
-.recipe-card-full-body.rec-32 { transition-delay: 2170ms; }
-.recipe-card-full-body.rec-33 { transition-delay: 2240ms; }
-.recipe-card-full-body.rec-34 { transition-delay: 2310ms; }
-.recipe-card-full-body.rec-35 { transition-delay: 2380ms; }
-.recipe-card-full-body.rec-36 { transition-delay: 2450ms; }
-.recipe-card-full-body.rec-37 { transition-delay: 2520ms; }
-.recipe-card-full-body.rec-38 { transition-delay: 2590ms; }
+.recipe-card-full.rec-1 { transition-delay: 0ms; }
+.recipe-card-full.rec-2 { transition-delay: 70ms; }
+.recipe-card-full.rec-3 { transition-delay: 140ms; }
+.recipe-card-full.rec-4 { transition-delay: 210ms; }
+.recipe-card-full.rec-5 { transition-delay: 280ms; }
+.recipe-card-full.rec-6 { transition-delay: 350ms; }
+.recipe-card-full.rec-7 { transition-delay: 420ms; }
+.recipe-card-full.rec-8 { transition-delay: 490ms; }
+.recipe-card-full.rec-9 { transition-delay: 560ms; }
+.recipe-card-full.rec-10 { transition-delay: 630ms; }
+.recipe-card-full.rec-11 { transition-delay: 700ms; }
+.recipe-card-full.rec-12 { transition-delay: 770ms; }
+.recipe-card-full.rec-13 { transition-delay: 840ms; }
+.recipe-card-full.rec-14 { transition-delay: 910ms; }
+.recipe-card-full.rec-15 { transition-delay: 980ms; }
+.recipe-card-full.rec-16 { transition-delay: 1050ms; }
+.recipe-card-full.rec-17 { transition-delay: 1120ms; }
+.recipe-card-full.rec-18 { transition-delay: 1190ms; }
+.recipe-card-full.rec-19 { transition-delay: 1260ms; }
+.recipe-card-full.rec-20 { transition-delay: 1330ms; }
+.recipe-card-full.rec-21 { transition-delay: 1400ms; }
+.recipe-card-full.rec-22 { transition-delay: 1470ms; }
+.recipe-card-full.rec-23 { transition-delay: 1540ms; }
+.recipe-card-full.rec-24 { transition-delay: 1610ms; }
+.recipe-card-full.rec-25 { transition-delay: 1680ms; }
+.recipe-card-full.rec-26 { transition-delay: 1750ms; }
+.recipe-card-full.rec-27 { transition-delay: 1820ms; }
+.recipe-card-full.rec-28 { transition-delay: 1890ms; }
+.recipe-card-full.rec-29 { transition-delay: 1960ms; }
+.recipe-card-full.rec-30 { transition-delay: 2030ms; }
+.recipe-card-full.rec-31 { transition-delay: 2100ms; }
+.recipe-card-full.rec-32 { transition-delay: 2170ms; }
+.recipe-card-full.rec-33 { transition-delay: 2240ms; }
+.recipe-card-full.rec-34 { transition-delay: 2310ms; }
+.recipe-card-full.rec-35 { transition-delay: 2380ms; }
+.recipe-card-full.rec-36 { transition-delay: 2450ms; }
+.recipe-card-full.rec-37 { transition-delay: 2520ms; }
+.recipe-card-full.rec-38 { transition-delay: 2590ms; }
 
 /* Image fade-in on load */
 .recipe-card-image img {
@@ -1118,6 +1175,12 @@ button:focus-visible {
 .fade-out.fading-out {
     opacity: 0;
     transform: translateY(-10px);
+}
+
+/* ---- Modal Content Animation ---- */
+.modal.active .modal-content {
+    opacity: 1;
+    transform: scale(1);
 }
 
 /* ---- Hover Transitions ---- */
@@ -1499,7 +1562,9 @@ button:focus-visible {
 }
 
 .success-icon {
-    font-size: 2.5rem;
+    /* Inline SVG replaces default; keep minimal sizing */
+    width: 40px;
+    height: 40px;
     margin-bottom: 16px;
 }
 
@@ -1581,10 +1646,7 @@ button:focus-visible {
 }
 
 .about-intro-content {
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: 32px;
-    align-items: center;
+    display: block;
 }
 
 .about-intro-content h2 {
@@ -1615,6 +1677,20 @@ button:focus-visible {
     align-items: center;
     justify-content: center;
     border: 1px solid var(--border);
+}
+
+.about-image {
+    width: 100%;
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border);
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
 }
 
 /* Vision & Mission Section */
