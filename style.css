@@ -744,6 +744,44 @@ button:focus-visible {
     gap: 24px;
 }
 
+/* Search wrapper styling */
+.search-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.search-icon {
+    position: absolute;
+    left: 14px;
+    font-size: 18px;
+    color: var(--primary);
+    pointer-events: none;
+}
+
+/* Search input styling */
+.search-input {
+    padding: 8px 16px 8px 40px;
+    border: 1.5px solid var(--border);
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    color: var(--text);
+    background: var(--white);
+    cursor: text;
+    transition: border-color 0.2s, box-shadow 0.2s ease;
+}
+
+.search-input:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(139, 0, 0, 0.2);
+}
+
+.search-input::placeholder {
+    color: var(--text-muted);
+}
+
 .recipe-card-full {
     scroll-margin-top: 90px;
 }
@@ -998,19 +1036,33 @@ button:focus-visible {
         right: 0;
         flex-direction: column;
         gap: 0;
-        padding: 8px 20px 16px;
+        padding: 0;
         background: var(--white);
-        border-bottom: 1px solid var(--border);
+        opacity: 0;
+        transform: translateY(-10px);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+        visibility: hidden;
     }
 
     .nav-menu.active {
         display: flex;
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
     }
 
     .nav-link {
-        display: inline-block;
-        padding: 10px 0;
-        border-bottom: 0;
+        display: block;
+        padding: 16px 20px;
+        transition: color 0.3s ease;
+    }
+
+    .nav-link:hover {
+        color: var(--primary);
+    }
+
+    .nav-link.active {
+        color: var(--primary);
     }
 
     .hero {
