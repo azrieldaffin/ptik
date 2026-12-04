@@ -15,7 +15,7 @@
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
-                <span class="logo-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"/><path d="M5 21v-4a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v4"/></svg></span>
+                <span class="logo-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="3" width="3" height="3" fill="currentColor" rx="0.5"/><rect x="7" y="8" width="3.5" height="14" fill="currentColor" rx="0.5"/><path fill="currentColor" d="M12 7v11h2c1 0 2 1 2 2s-1 2-2 2h-2l2 2h-2z"/></svg></span>
                 <span class="logo-text">Infokan <span class="logo-accent">Resep</span></span>
             </a>
             <ul class="nav-menu" id="nav-menu">
@@ -48,6 +48,10 @@
 
             <!-- Filter kategori (data-filter dipakai script.js) -->
             <div class="filter-bar fade-in" role="group" aria-label="Filter kategori resep">
+                <div class="search-wrapper">
+                    <svg class="search-icon" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    <input type="search" id="recipeSearch" class="search-input" placeholder="Cari nama makanan..." aria-label="Cari nama makanan">
+                </div>
                 <button type="button" class="filter-btn active" data-filter="semua">Semua</button>
                 <button type="button" class="filter-btn" data-filter="makanan-berat">Makanan Berat</button>
                 <button type="button" class="filter-btn" data-filter="makanan-ringan">Makanan Ringan</button>
@@ -781,7 +785,7 @@
             </div>
 
             <!-- Tampil kalau filter tidak punya hasil (mis. Dessert) -->
-            <p class="recipe-empty" id="recipeEmpty" hidden>Resep untuk kategori ini segera hadir. Coba kategori lain dulu, ya!</p>
+            <p class="recipe-empty" id="recipeEmpty" hidden>Resep untuk ini segera hadir. Coba resep lain dulu, ya!</p>
         </div>
     </main>
 

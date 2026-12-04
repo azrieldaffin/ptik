@@ -54,18 +54,28 @@ document.addEventListener('DOMContentLoaded', function () {
         // Close menu when clicking a link
         document.querySelectorAll('.nav-link').forEach(function (link) {
             link.addEventListener('click', function () {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-                document.body.style.overflow = '';
+                if (navMenu.classList.contains('active')) {
+                    navMenu.classList.add('fading-out');
+                    setTimeout(() => {
+                        hamburger.classList.remove('active');
+                        navMenu.classList.remove('active');
+                        navMenu.classList.remove('fading-out');
+                        document.body.style.overflow = '';
+                    }, 400); // Matches .fade-out transition time
+                }
             });
         });
 
         // Close menu when clicking outside
         document.addEventListener('click', function (e) {
-            if (!hamburger.contains(e.target) && !navMenu.contains(e.target)) {
-                hamburger.classList.remove('active');
-                navMenu.classList.remove('active');
-                document.body.style.overflow = '';
+            if (!hamburger.contains(e.target) && !navMenu.contains(e.target) && navMenu.classList.contains('active')) {
+                navMenu.classList.add('fading-out');
+                setTimeout(() => {
+                    hamburger.classList.remove('active');
+                    navMenu.classList.remove('active');
+                    navMenu.classList.remove('fading-out');
+                    document.body.style.overflow = '';
+                }, 400); // Matches .fade-out transition time
             }
         });
     }
@@ -121,14 +131,31 @@ document.addEventListener('DOMContentLoaded', function () {
     let displayedCount = allRecipes.length;
 
     // Filter and show recipes (show all matching recipes)
-    function filterAndDisplay(filter = 'semua') {
+    function filterAndDisplay(filter = 'semua', searchTerm = '') {
+        // Reset active state on filter buttons when using search
+        if (searchTerm.trim() !== '' && filter !== 'semua') {
+            filterBtns.forEach(function (b) { b.classList.remove('active'); });
+            document.querySelector('.filter-btn[data-filter="semua"]').classList.add('active');
+        }
+
         let count = 0;
         let visibleIndex = 0;
+        const searchLower = searchTerm.toLowerCase().trim();
 
         recipeCards.forEach(function (card, index) {
             const category = card.getAttribute('data-category');
+            const cardTitle = card.querySelector('.recipe-card-title').textContent.toLowerCase();
+            const cardId = card.id.toLowerCase();
 
-            if (filter === 'semua' || category === filter) {
+            // Check category match
+            const categoryMatch = filter === 'semua' || category === filter;
+
+            // Check search match
+            const searchMatch = searchLower === '' ||
+                                cardTitle.includes(searchLower) ||
+                                cardId.includes(searchLower);
+
+            if (categoryMatch && searchMatch) {
                 card.classList.remove('hidden');
                 card.style.display = '';
                 count++;
@@ -166,9 +193,22 @@ document.addEventListener('DOMContentLoaded', function () {
             btn.classList.add('active');
 
             var filter = btn.getAttribute('data-filter');
-            filterAndDisplay(filter);
+            const searchInput = document.getElementById('recipeSearch');
+            const searchTerm = searchInput ? searchInput.value : '';
+            filterAndDisplay(filter, searchTerm);
         });
     });
+
+    // Search input handler
+    const searchInput = document.getElementById('recipeSearch');
+    if (searchInput) {
+        searchInput.addEventListener('input', function () {
+            const searchTerm = this.value;
+            const activeFilter = document.querySelector('.filter-btn.active');
+            const filter = activeFilter ? activeFilter.getAttribute('data-filter') : 'semua';
+            filterAndDisplay(filter, searchTerm);
+        });
+    }
 
     // Update stagger classes based on visible count
     function updateStaggerClasses() {
