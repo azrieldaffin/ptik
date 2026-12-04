@@ -256,11 +256,16 @@ button:focus-visible {
 /* ---- Hero ---- */
 .hero {
     position: relative;
-    padding: 88px 0 96px;
+    padding: 72px 0 96px;
     text-align: center;
     background: var(--primary);
     color: var(--white);
     overflow: hidden;
+}
+
+/* ---- Hero for home page with tighter spacing ---- */
+.hero-home {
+    padding: 60px 0 80px;
 }
 
 .hero-overlay {
@@ -326,9 +331,55 @@ button:focus-visible {
     border-color: var(--white);
 }
 
+/* ---- Hero for home page ---- */
+.hero-home .hero-title {
+    font-size: 3.2rem;
+    line-height: 1.1;
+}
+
+.hero-home .hero-description {
+    max-width: 680px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.hero-home .hero-buttons {
+    margin-top: 20px;
+}
+
+/* ---- Scroll indicator for home page ---- */
+.hero-home .hero-scroll-indicator {
+    display: block;
+    position: absolute;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1;
+    color: var(--white);
+    opacity: 0.8;
+}
+
+.hero-home .hero-scroll-indicator span {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.hero-home .hero-scroll-indicator .scroll-arrow {
+    width: 20px;
+    height: 20px;
+    border: solid var(--white);
+    border-width: 2px 2px 0 0;
+    transform: rotate(-45deg);
+}
+
 /* ---- Hero for non-home pages (resep, tentang, kontak) ---- */
 .hero:not(.hero-home) .hero-title {
     font-size: 2.4rem;
+    line-height: 1.25;
 }
 
 .hero:not(.hero-home) .hero-description {
