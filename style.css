@@ -30,6 +30,10 @@
 --radius-lg: 24px;
 --radius-card: 12px;
 --radius-btn: 8px;
+--primary-text: var(--white);
+--accent-text: var(--white);
+--accent-soft-text: var(--text);
+--dark-text: var(--white);
     --font-heading: 'Playfair Display', Georgia, serif;
     --font-body: 'Poppins', 'Segoe UI', Arial, sans-serif;
 }
