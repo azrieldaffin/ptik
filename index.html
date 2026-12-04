@@ -14,17 +14,17 @@
             font-family: var(--font-body);
             letter-spacing: -0.01em;
         }
-        h1, h2, h3, .section-title, .hero-title, .recipe-card-title, .page-header-title {
+        h1, h2, h3, .section-title, .hero-title, .recipe-card-title {
             font-family: var(--font-heading);
         }
     </style>
 </head>
-<body>
+<body class="fade-initial">
     <!-- Navigation -->
     <nav class="navbar" id="navbar">
         <div class="nav-container">
             <a href="index.html" class="nav-logo">
-                <span class="logo-icon">🍛</span>
+                <span class="logo-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v2l2 8-6 5-5-3 2-8L12 2z"/><path d="M2 6l20 0"/><path d="M6 10l4 6h4l4-6"/><path d="M10 19l4 6H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h4l4 6"/></svg></span>
                 <span class="logo-text">Infokan <span class="logo-accent">Resep</span></span>
             </a>
             <ul class="nav-menu" id="nav-menu">
@@ -69,85 +69,77 @@
             </div>
             <div class="featured-grid">
                 <!-- Card 1: Mie Aceh -->
-                <div class="recipe-card recipe-card-full-body rec-1 fade-in" id="featured-mie-aceh" data-category="makanan-berat">
+                <article class="recipe-card recipe-card-full rec-1 fade-in" id="mie-aceh" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-category-tag">Aceh</span>
+                        <span class="recipe-card-badge">Aceh</span>
                         <div class="recipe-card-overlay">
                             <img src="images/ACEH.png" alt="Mie Aceh" width="350" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <span class="recipe-card-full-title">Mie Aceh Bersama</span>
-                        <p class="recipe-card-full-desc">Mi kuning keemasan dengan bumbu rempah lapisan gurih, disajikan dengan daging sapi dan kenikir pandan.</p>
-                        <div class="recipe-card-full-meta">
-                            <span>35 menit</span>
-                            <span>Sedang</span>
-                            <span>4 Porsi</span>
-                            <span>Rp 35.000 - 50.000</span>
+                        <h2 class="recipe-card-title">Mie Aceh Bersama</h2>
+                        <p class="recipe-card-desc">Mi kuning keemasan dengan bumbu rempah lapisan gurih, disajikan dengan daging sapi dan kenikir pandan.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 35 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
                         </div>
-                        <button type="button" class="btn btn-primary btn-sm recipe-detail-btn" data-recipe="mie-aceh">Lihat Resep Lengkap</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="mie-aceh">Lihat Detail</button>
                     </div>
-                </div>
+                </article>
                 <!-- Card 2: Rendang -->
-                <div class="recipe-card recipe-card-full-body rec-2 fade-in" id="featured-rendang" data-category="makanan-berat">
+                <article class="recipe-card recipe-card-full rec-2 fade-in" id="rendang" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-category-tag">Minang</span>
+                        <span class="recipe-card-badge">Minang</span>
                         <div class="recipe-card-overlay">
                             <img src="images/SUMBAR.png" alt="Rendang" width="350" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <span class="recipe-card-full-title">Rendang Daging Sapi Legendaris</span>
-                        <p class="recipe-card-full-desc">Daging sapi uda membusar dalam santan dan rempah sehingga bumbu mengering kaya emas kuning pekat.</p>
-                        <div class="recipe-card-full-meta">
-                            <span>2-3 jam</span>
-                            <span>Sulit</span>
-                            <span>4 Porsi</span>
-                            <span>Rp 120.000 - 180.000</span>
+                        <h2 class="recipe-card-title">Rendang Daging Sapi Legendaris</h2>
+                        <p class="recipe-card-desc">Daging sapi uda membusar dalam santan dan rempah sehingga bumbu mengering kaya emas kuning pekat.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 2-3 jam</span>
+                            <span class="meta-item">📊 Sulit</span>
                         </div>
-                        <button type="button" class="btn btn-primary btn-sm recipe-detail-btn" data-recipe="rendang">Lihat Resep Lengkap</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="rendang">Lihat Detail</button>
                     </div>
-                </div>
+                </article>
                 <!-- Card 3: Gulai Ikan Patin -->
-                <div class="recipe-card recipe-card-full-body rec-3 fade-in" id="featured-gulai-ikan-patin" data-category="makanan-berat">
+                <article class="recipe-card recipe-card-full rec-3 fade-in" id="gulai-ikan-patin" data-category="makanan-berat">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-category-tag">Riau</span>
+                        <span class="recipe-card-badge">Riau</span>
                         <div class="recipe-card-overlay">
                             <img src="images/RIAU.png" alt="Gulai Ikan Patin" width="350" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <span class="recipe-card-full-title">Gulai Ikan Patin Khas</span>
-                        <p class="recipe-card-full-desc">Ikan patin berukuran besar berkuah lembut dengan santan dan bumbu kunyit yang wangi sedap.</p>
-                        <div class="recipe-card-full-meta">
-                            <span>40 menit</span>
-                            <span>Sedang</span>
-                            <span>4 Porsi</span>
-                            <span>Rp 65.000 - 90.000</span>
+                        <h2 class="recipe-card-title">Gulai Ikan Patin Khas</h2>
+                        <p class="recipe-card-desc">Ikan patin berukuran besar berkuah lembut dengan santan dan bumbu kunyit yang wangi sedap.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 40 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
                         </div>
-                        <button type="button" class="btn btn-primary btn-sm recipe-detail-btn" data-recipe="gulai-ikan-patin">Lihat Resep Lengkap</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="gulai-ikan-patin">Lihat Detail</button>
                     </div>
-                </div>
+                </article>
                 <!-- Card 4: Pempek -->
-                <div class="recipe-card recipe-card-full-body rec-4 fade-in" id="featured-pempek" data-category="makanan-ringan">
+                <article class="recipe-card recipe-card-full rec-4 fade-in" id="pempek" data-category="makanan-ringan">
                     <div class="recipe-card-image">
-                        <span class="recipe-card-category-tag">Sumatera Selatan</span>
+                        <span class="recipe-card-badge">Sumatera Selatan</span>
                         <div class="recipe-card-overlay">
                             <img src="images/SUMSEL.png" alt="Pempek" width="350" loading="lazy" decoding="async">
                         </div>
                     </div>
                     <div class="recipe-card-body">
-                        <span class="recipe-card-full-title">Pempek Cuko Pedas</span>
-                        <p class="recipe-card-full-desc">Olahan ikan dan sagu yang kenyal, disantap dengan kuah cuko asam manis pedas yang menggoda.</p>
-                        <div class="recipe-card-full-meta">
-                            <span>60 menit</span>
-                            <span>Sedang</span>
-                            <span>4 Porsi</span>
-                            <span>Rp 25.000 - 40.000</span>
+                        <h2 class="recipe-card-title">Pempek Cuko Pedas</h2>
+                        <p class="recipe-card-desc">Olahan ikan dan sagu yang kenyal, disantap dengan kuah cuko asam manis pedas yang menggoda.</p>
+                        <div class="recipe-card-meta">
+                            <span class="meta-item">⏱️ 60 menit</span>
+                            <span class="meta-item">📊 Sedang</span>
                         </div>
-                        <button type="button" class="btn btn-primary btn-sm recipe-detail-btn" data-recipe="pempek">Lihat Resep Lengkap</button>
+                        <button type="button" class="btn btn-outline btn-sm recipe-detail-btn" data-recipe="pempek">Lihat Detail</button>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
@@ -169,7 +161,7 @@
                     </div>
                     <h3 class="category-title">Hidangan Utama</h3>
                     <p class="category-desc">Hidangan utama mengenyangkan seperti nasi goreng, rendang, dan soto untuk keluarga.</p>
-                    <span class="category-count">39 Resep</span>
+                    <span class="category-count">26 Resep</span>
                 </a>
                 <a href="resep.html?kategori=makanan-ringan" class="category-card fade-in">
                     <div class="category-icon">
@@ -250,55 +242,30 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <div class="footer-logo">
-                        <span class="logo-icon">🍛</span>
-                        <span class="logo-text">Infokan<span class="logo-accent">Resep</span></span>
-                    </div>
-                    <p class="footer-desc">Menelusuri jejak kuliner Indonesia lewat resep yang kami kumpulkan dari setiap lengok dunia.</p>
-                    <div class="footer-social">
-                        <a href="https://instagram.com" class="social-link" aria-label="Instagram">Instagram</a>
-                        <a href="https://facebook.com" class="social-link" aria-label="Facebook">Facebook</a>
-                        <a href="https://youtube.com" class="social-link" aria-label="YouTube">YouTube</a>
-                        <a href="https://tiktok.com" class="social-link" aria-label="TikTok">TikTok</a>
-                    </div>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-heading">Ikuti Kami</h4>
-                    <ul class="footer-links">
-                        <li><a href="index.html">Beranda</a></li>
-                        <li><a href="tentang.html">Tentang Kami</a></li>
-                        <li><a href="resep.html">Semua Resep</a></li>
-                        <li><a href="kontak.html">Kolaborasi</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-heading">Kategori Populer</h4>
-                    <ul class="footer-links">
-                        <li><a href="resep.html">Menu Khas Ibu</a></li>
-                        <li><a href="resep.html">Resep Cepat Saji</a></li>
-                        <li><a href="resep.html">Masakan Pagi</a></li>
-                        <li><a href="resep.html">Pajanan Tradisional</a></li>
-                    </ul>
-                </div>
-                <div class="footer-col">
-                    <h4 class="footer-heading">Resepsiku</h4>
-                    <ul class="footer-contact">
-                        <li>📧 info@infokanresep.id</li>
-                        <li>📞 +62 812 3456 7890</li>
-                        <li>📍 Jakarta, Indonesia</li>
-                    </ul>
-                </div>
+            <div class="footer-col">
+                <h4 class="footer-heading">Hubungi Kami</h4>
+                <ul class="footer-contact">
+                    <li>📧 info@infokanresep.id</li>
+                    <li>📞 +62 812 3456 789</li>
+                    <li>📍 Depok, Jawa Barat</li>
+                </ul>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2026 Infokan Resep | Dibuat dengan ❤️ di Jakarta</p>
+                <p>&copy; 2026 Infokan Resep</p>
             </div>
         </div>
     </footer>
 
+    <!-- Modal detail resep (diisi oleh script.js) -->
+    <div class="modal" id="recipeModal" role="dialog" aria-modal="true" aria-label="Detail resep">
+        <div class="modal-content">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Tutup detail resep">&times;</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
     <!-- Back to Top Button -->
-    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+    <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg></button>
 
     <script src="script.js"></script>
 </body>

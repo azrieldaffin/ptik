@@ -1,30 +1,43 @@
 document.addEventListener('DOMContentLoaded', function () {
 
-    // ---- Anti-Blank Safeguard: Pastikan fade-in tidak stuck di opacity: 0 ----
-    // Setelah 500ms elemen .fade-in/.reveal di viewport mendapat class visible,
-    // dengan pengaman maksimal 1.5 detik agar tidak ada element terjebak.
+    // ---- Scroll Reveal (Fade-Up) Animation ----
+    // Purpose: Guide user attention to content as they scroll, establishing visual hierarchy
+    // MOTION dial: 2 (scroll-reveal)
+    // Respects prefers-reduced-motion; no animation >5s, so no pause control needed
+    var prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var scrollObserver = null;
+
     (function () {
-        var alreadyRun = false;
-        if (alreadyRun) return;
-        alreadyRun = true;
-
-        setTimeout(function () {
-            var elements = document.querySelectorAll('.fade-in, .reveal');
-            var maxTimeout = setTimeout(function () {
-                // Force all remaining hidden fade-ins to become visible after 1.5s
-                elements = document.querySelectorAll('.fade-in:not(.visible), .reveal:not(.visible)');
-                elements.forEach(function (el) {
-                    if (!el.getBoundingClientRect().height) return;
-                    el.classList.add('visible');
-                });
-            }, 1500);
-
-            elements.forEach(function (el) {
-                if (el.getBoundingClientRect().top <= window.innerHeight && el.getBoundingClientRect().bottom >= 0) {
-                    el.classList.add('visible');
-                }
+        // If reduced motion, make all fade-in elements immediately visible
+        if (prefersReducedMotion) {
+            document.querySelectorAll('.fade-in, .reveal').forEach(function (el) {
+                el.classList.add('visible');
             });
-        }, 500);
+            return;
+        }
+
+        scrollObserver = new IntersectionObserver(function (entries) {
+            // Stagger only within this batch: elements entering the viewport
+            // together get 30ms steps; one scrolled in alone shows with no delay
+            var batch = entries.filter(function (e) { return e.isIntersecting; })
+                .sort(function (a, b) { return a.boundingClientRect.top - b.boundingClientRect.top; });
+
+            batch.forEach(function (entry, i) {
+                entry.target.style.transitionDelay = (i * 30) + 'ms';
+                entry.target.classList.add('visible');
+                scrollObserver.unobserve(entry.target);
+            });
+        }, {
+            root: null,
+            rootMargin: '0px 0px -10% 0px',
+            threshold: 0
+        });
+
+        // Observe all fade-in elements (meaningful content sections, not every div)
+        // Hero elements are included - they're in viewport on load so IntersectionObserver triggers immediately
+        document.querySelectorAll('.fade-in, .reveal').forEach(function (el) {
+            scrollObserver.observe(el);
+        });
     })();
 
     // ---- Mobile Hamburger Menu ----
@@ -87,7 +100,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
     // ---- Recipe Category Filter ----
     const filterBtns = document.querySelectorAll('.filter-btn');
-    const recipeCards = document.querySelectorAll('.recipe-card-full-body');
+    const recipeCards = document.querySelectorAll('.recipe-card-full');
     const recipeCount = document.getElementById('recipeCount');
     const recipeEmpty = document.getElementById('recipeEmpty');
     const recipesGrid = document.querySelector('.recipes-grid');
@@ -137,6 +150,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
         // Update stagger classes based on visible count
         updateStaggerClasses();
+
+        // Trigger fade-in animation for newly visible cards
+        triggerCardFadeIn();
     }
 
     // Initial filter - show all recipes
@@ -168,12 +184,40 @@ document.addEventListener('DOMContentLoaded', function () {
             });
         }
 
-        // Add new stagger classes with 70ms increments (0ms-630ms)
+        // Add new stagger classes with 30ms increments (0ms-1110ms for 38 cards)
         for (let i = 0; i < visibleCards.length && i < 38; i++) {
             if (visibleCards[i]) {
                 visibleCards[i].classList.add('rec-' + (i + 1));
             }
         }
+    }
+
+    // Restart the fade-up for cards in view after filtering; cards below
+    // the fold go back to the scroll observer so they still animate
+    function triggerCardFadeIn() {
+        const visibleCards = Array.from(recipeCards).filter(card => {
+            return !card.classList.contains('hidden') && card.style.display !== 'none';
+        });
+
+        visibleCards.forEach(function (card) {
+            card.classList.remove('visible');
+            card.style.transitionDelay = '';
+        });
+
+        // Force reflow so removing .visible resets the transition
+        visibleCards.forEach(function (card) {
+            void card.offsetWidth;
+        });
+
+        visibleCards.forEach(function (card) {
+            if (prefersReducedMotion) {
+                card.classList.add('visible');
+            } else if (card.getBoundingClientRect().top < window.innerHeight) {
+                card.classList.add('visible');
+            } else if (scrollObserver) {
+                scrollObserver.observe(card);
+            }
+        });
     }
 
     // ---- Recipe Detail Modal ----
@@ -1078,7 +1122,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             // Gambar modal diambil dari gambar di kartu resep.
             // Jadi kalau foto asli nanti dipasang di kartu, modal ikut berubah otomatis.
-            var card = btn.closest('.recipe-card-full-body, .recipe-card-full');
+            var card = btn.closest('.recipe-card-full');
             var cardImg = card ? card.querySelector('img') : null;
             var headerHtml = cardImg
                 ? '<div class="modal-header-image">' +
